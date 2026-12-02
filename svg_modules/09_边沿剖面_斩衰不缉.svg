@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="440 1104 220 52" width="220" height="52" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, SimSun, serif">
+  <defs>
+    <style>
+      text { font-family: "Noto Serif CJK SC", "Noto Serif SC", "Songti SC", "SimSun", serif; }
+      .title { font-size: 22px; font-weight: 700; fill: #24211D; letter-spacing: 1px; }
+      .subtitle { font-size: 12.5px; fill: #5C5549; }
+      .badge-text { font-size: 12px; font-weight: 700; fill: #FAF7F0; letter-spacing: 1px; }
+      .sec-title { font-size: 15px; font-weight: 700; fill: #24211D; }
+      .sec-sub { font-size: 11.5px; fill: #6B6356; }
+      .label-b { font-size: 12px; font-weight: 700; fill: #24211D; }
+      .label { font-size: 11px; fill: #3E3931; }
+      .label-sm { font-size: 10px; fill: #5C5549; }
+      .dim-r { font-size: 10.5px; font-weight: 700; fill: #A62B21; }
+      .dim-b { font-size: 10.5px; font-weight: 700; fill: #2B4C65; }
+      .dim-k { font-size: 10.5px; font-weight: 700; fill: #3E3931; }
+      .note-title { font-size: 12px; font-weight: 700; fill: #A62B21; }
+      .note-text { font-size: 11px; fill: #4A443A; }
+    </style>
+  </defs>
+  <rect x="440" y="1104" width="220" height="52" fill="#FFFDF9"/>
+      <line x1="450" y1="1132" x2="625" y2="1132" stroke="#24211D" stroke-width="5"/>
+    <line x1="450" y1="1132" x2="625" y2="1132" stroke="#EFE7D4" stroke-width="3"/>
+    <path d="M 625,1129 L 642,1125 M 625,1132 L 645,1132 M 625,1135 L 641,1139" stroke="#A62B21" stroke-width="1.2"/>
+<g class="badge-pin"><circle cx="635.0" cy="1118.0" r="8.5" fill="#A62B21" stroke="#FFFDF9" stroke-width="2.0"/><text x="635.0" y="1121.4" text-anchor="middle" style="font-size:10.0px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">1</text></g>
+</svg>

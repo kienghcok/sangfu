@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="94 158 222 270" width="222" height="270" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, SimSun, serif">
+  <defs>
+    <style>
+      text { font-family: "Noto Serif CJK SC", "Noto Serif SC", "Songti SC", "SimSun", serif; }
+      .title { font-size: 22px; font-weight: 700; fill: #24211D; letter-spacing: 1px; }
+      .subtitle { font-size: 12px; fill: #5C5549; }
+      .badge-text { font-size: 12px; font-weight: 700; fill: #FAF7F0; letter-spacing: 1px; }
+      .sec-title { font-size: 14.5px; font-weight: 700; fill: #24211D; }
+      .sec-sub { font-size: 11px; fill: #6B6356; }
+      .label-b { font-size: 11.5px; font-weight: 700; fill: #24211D; }
+      .label { font-size: 10.8px; fill: #3E3931; }
+      .label-sm { font-size: 9.8px; fill: #5C5549; }
+      .dim-r { font-size: 10.2px; font-weight: 700; fill: #A62B21; }
+      .dim-b { font-size: 10.2px; font-weight: 700; fill: #2B4C65; }
+      .dim-k { font-size: 10.2px; font-weight: 700; fill: #3E3931; }
+      .note-title { font-size: 11.5px; font-weight: 700; fill: #A62B21; }
+      .note-text { font-size: 10.6px; fill: #4A443A; }
+    </style>
+    <pattern id="juma-loose" width="16" height="12" patternUnits="userSpaceOnUse">
+      <rect width="16" height="12" fill="#D5BE90"/>
+      <path d="M -2,10 L 10,-2 M 6,14 L 18,2" stroke="#7E663D" stroke-width="1.35"/>
+      <path d="M 1,12 L 13,0 M 9,14 L 21,2" stroke="#EFE2C4" stroke-width="0.9"/>
+      <path d="M 0,4 L 16,4 M 0,9 L 16,9" stroke="#A68C5D" stroke-width="0.65" stroke-dasharray="4,2"/>
+    </pattern>
+    <pattern id="thin-cord" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="#E3D2AE"/>
+      <path d="M -1,5 L 5,-1 M 2,8 L 8,2" stroke="#8C7348" stroke-width="0.95"/>
+    </pattern>
+    <linearGradient id="band-shade-v" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF9EB" stop-opacity="0.32"/>
+      <stop offset="45%" stop-color="#D5BE90" stop-opacity="0.0"/>
+      <stop offset="100%" stop-color="#3E2F18" stop-opacity="0.34"/>
+    </linearGradient>
+    <linearGradient id="band-back-v" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9A8257"/>
+      <stop offset="100%" stop-color="#BDA578"/>
+    </linearGradient>
+    <linearGradient id="hemp-fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ECE3CE" stop-opacity="1"/>
+      <stop offset="70%" stop-color="#ECE3CE" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FFFDF9" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="skin-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FAF6EE"/>
+      <stop offset="100%" stop-color="#EFE7D8"/>
+    </linearGradient>
+    <marker id="arr-r-e" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 7.5 4 L 0 6.5 Z" fill="#A62B21"/>
+    </marker>
+  </defs>
+  <rect x="94" y="158" width="222" height="270" fill="#FFFDF9"/>
+      <!-- ① 与 03-v4 100% 统一之柔和渐隐肩部与规范 3/4 头像（虚线参考，无底边硬线！） -->
+    <g id="head-ref-unified">
+      <path d="M 120,418 C 128,376 152,360 170,354 L 174,322 L 224,322 L 228,354 C 254,362 278,378 286,418 Z" fill="url(#hemp-fade)" stroke="none"/>
+      <path d="M 120,416 C 128,376 152,360 170,354 M 228,354 C 254,362 278,378 286,416" fill="none" stroke="#8C8375" stroke-width="1" stroke-dasharray="3.5,2"/>
+      <path d="M 172,322 L 172,358 Q 198,370 226,356 L 224,320 Z" fill="url(#skin-grad)" stroke="#8C8375" stroke-width="0.95" stroke-dasharray="3,2"/>
+
+      <!-- 远侧细绳缨（自远侧颌下自然绕出汇入颐下平结，零穿脸、零断缝！） -->
+      <path d="M 150,312 C 152,329 157,344 165,356" fill="none" stroke="#24211D" stroke-width="3.8" stroke-linecap="round"/>
+      <path d="M 150,312 C 152,329 157,344 165,356" fill="none" stroke="url(#thin-cord)" stroke-width="2.1" stroke-linecap="round"/>
+
+      <!-- 100% 同步 03-v4 的规范 3/4 头像轮廓（头顶 y=194, 下颌 y=330） -->
+      <path d="M 154,234 C 147,246 145,256 147,264 C 144,274 144,284 148,295 C 152,312 162,328 177,330 C 196,333 223,324 241,306 C 258,288 264,262 260,234 C 256,204 230,194 200,194 C 172,194 158,210 154,234 Z" fill="url(#skin-grad)" stroke="#7A8691" stroke-width="1.1" stroke-dasharray="3.5,2"/>
+      <!-- 内戴斩衰丧冠虚线参考（示首绖套于冠武之外） -->
+      <path d="M 160,234 C 164,192 184,168 210,168 C 236,168 254,190 258,232" fill="none" stroke="#C87E76" stroke-width="1.1" stroke-dasharray="3.5,2.5"/>
+      <!-- 3/4 柔和五官与近侧左耳参考 -->
+      <path d="M 212,256 C 206,257 206,281 214,285 C 220,287 223,273 219,261" fill="#F6F1E6" stroke="#7A8691" stroke-width="0.95" stroke-dasharray="3,2"/>
+      <path d="M 149,257 Q 154,254 159,257 M 170,258 Q 178,255 186,258 M 151,264 Q 155,262 158,264 M 172,265 Q 178,263 184,265" fill="none" stroke="#8C96A0" stroke-width="0.95"/>
+      <path d="M 163,262 C 161,272 158,279 155,284 C 154,286 157,288 162,288 M 155,303 Q 163,306 172,303" fill="none" stroke="#8C96A0" stroke-width="0.95"/>
+    </g>
+
+    <!-- ② 立体粗苴麻首绖后半圈（封闭双边轮廓 + 深暗立体渐变） -->
+    <path d="M 136,227 C 138,208 170,198 212,200 C 254,202 276,214 275,232 L 265,241 C 260,226 238,217 208,216 C 174,215 150,223 144,236 Z" fill="url(#band-back-v)" stroke="#24211D" stroke-width="1.25" stroke-linejoin="round"/>
+
+    <!-- ③ 立体粗苴麻首绖前半圈（经额前绕左耳前景，封闭轮廓 + 粗麻纹理 + 立体阴影 + 斜向绞合压痕！） -->
+    <path d="M 136,227 C 142,243 176,252 220,248 C 248,246 268,238 275,228 C 278,236 276,246 268,252 C 254,262 228,267 198,267 C 162,267 136,256 132,242 C 131,236 133,231 136,227 Z" fill="url(#juma-loose)" stroke="none"/>
+    <path d="M 136,227 C 142,243 176,252 220,248 C 248,246 268,238 275,228 C 278,236 276,246 268,252 C 254,262 228,267 198,267 C 162,267 136,256 132,242 C 131,236 133,231 136,227 Z" fill="url(#band-shade-v)" stroke="#24211D" stroke-width="1.35" stroke-linejoin="round"/>
+    <!-- 沿粗麻圈手绘两股松散纠合斜向压痕与毛刺纤维 -->
+    <g fill="none" stroke-linecap="round">
+      <path d="M 148,237 C 152,246 156,253 160,259 M 168,244 C 172,253 176,260 180,265 M 190,247 C 194,256 198,262 202,266 M 214,247 C 218,255 222,261 226,264" stroke="#5E4928" stroke-width="1.15" opacity="0.82"/>
+      <path d="M 152,239 C 156,248 160,254 164,260 M 172,245 C 176,254 180,260 184,265 M 194,248 C 198,256 202,262 206,266" stroke="#F4E7CA" stroke-width="0.85" opacity="0.72"/>
+      <!-- 粗麻边缘散刺 -->
+      <path d="M 142,252 L 138,257 M 174,264 L 172,269 M 208,266 L 209,271 M 266,254 L 270,258" stroke="#7A6238" stroke-width="0.85"/>
+    </g>
+    <!-- 绕行方向虚箭 -->
+    <path d="M 206,256 Q 178,258 156,248" fill="none" stroke="#A62B21" stroke-width="1.15" stroke-dasharray="3,2" marker-end="url(#arr-r-e)"/>
+
+    <!-- ④ 左耳前景「左本在下」立体叠压与细绳紧扎三周（告别火柴棍！） -->
+    <g id="shoudie-zuben-detail">
+      <!-- 内侧麻根束（居下贴头，色较暗，弯垂耳际留散须） -->
+      <path d="M 232,262 C 238,272 242,286 244,302 L 235,305 C 233,290 229,276 224,266 Z" fill="#A68D62" stroke="#24211D" stroke-width="1.15"/>
+      <path d="M 236,304 L 234,313 M 239,304 L 239,315 M 242,303 L 244,314 M 244,302 L 248,311" stroke="#5A472A" stroke-width="0.9" stroke-linecap="round"/>
+      <!-- 外侧麻梢束（压盖在麻根外侧上方，顺弯下垂带清晰麻纤维丝缕） -->
+      <path d="M 225,244 C 242,240 258,236 270,242 L 267,258 C 254,254 240,258 225,262 Z" fill="url(#juma-loose)" stroke="#24211D" stroke-width="1.25"/>
+      <path d="M 228,259 C 233,272 235,288 235,308 C 230,310 225,309 222,306 C 223,288 221,274 217,262 Z" fill="#DECAA0" stroke="#24211D" stroke-width="1.15"/>
+      <path d="M 224,268 Q 226,288 224,314 M 228,267 Q 230,290 229,318 M 231,269 Q 233,290 233,316 M 234,273 Q 236,292 238,313" fill="none" stroke="#6E5835" stroke-width="0.9" stroke-linecap="round"/>
+      <!-- 细麻绳紧绕三周缀束（微弧贴合粗麻截面，立体感十足） -->
+      <path d="M 224,242 Q 230,258 226,274" fill="none" stroke="#24211D" stroke-width="4.2" stroke-linecap="round"/>
+      <path d="M 224,242 Q 230,258 226,274" fill="none" stroke="url(#thin-cord)" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M 230,241 Q 236,257 232,273" fill="none" stroke="#24211D" stroke-width="4.2" stroke-linecap="round"/>
+      <path d="M 230,241 Q 236,257 232,273" fill="none" stroke="url(#thin-cord)" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M 236,240 Q 242,256 238,272" fill="none" stroke="#24211D" stroke-width="4.2" stroke-linecap="round"/>
+      <path d="M 236,240 Q 242,256 238,272" fill="none" stroke="url(#thin-cord)" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+
+    <!-- ⑤ 近侧首绖细麻绳缨与立体封闭颐下平结（零断缝！） -->
+    <path d="M 231,274 C 222,312 198,342 174,356" fill="none" stroke="#24211D" stroke-width="4.0" stroke-linecap="round"/>
+    <path d="M 231,274 C 222,312 198,342 174,356" fill="none" stroke="url(#thin-cord)" stroke-width="2.2" stroke-linecap="round"/>
+    <g transform="translate(169.0,358.0)">
+
+      <path d="M -5.3,2.9 C -7.7,8.6 -10.1,14.4 -12.5,19.2 L -8.2,20.6 C -5.8,15.4 -3.4,9.6 -1.0,4.3 Z" fill="url(#thin-cord)" stroke="#24211D" stroke-width="0.85" stroke-linejoin="round"/>
+      <path d="M 5.3,2.9 C 7.7,8.6 10.1,14.4 12.5,19.2 L 8.2,20.6 C 5.8,15.4 3.4,9.6 1.0,4.3 Z" fill="#E8D7B2" stroke="#24211D" stroke-width="0.85" stroke-linejoin="round"/>
+
+      <g stroke="#705B38" stroke-width="0.75" stroke-linecap="round">
+        <path d="M -12.0,19.4 L -13.9,23.0 M -10.6,19.9 L -11.5,24.0 M -8.6,20.4 L -8.2,23.5"/>
+        <path d="M 12.0,19.4 L 13.9,23.0 M 10.6,19.9 L 11.5,24.0 M 8.6,20.4 L 8.2,23.5"/>
+      </g>
+
+      <path d="M -6.7,-4.3 C -1.9,-5.8 2.9,-5.8 7.2,-3.8 L 5.8,0.5 C 1.9,-1.0 -1.9,-1.0 -5.8,0.5 Z" fill="#C2AA7B" stroke="#24211D" stroke-width="0.85" stroke-linejoin="round"/>
+      <path d="M -6.7,4.3 C -1.9,5.8 2.9,5.8 7.2,3.8 L 5.8,-0.5 C 1.9,1.0 -1.9,1.0 -5.8,-0.5 Z" fill="#C2AA7B" stroke="#24211D" stroke-width="0.85" stroke-linejoin="round"/>
+      <path d="M -1.0,-5.3 C -8.2,-6.2 -12.0,-2.9 -12.0,0.5 C -12.0,4.3 -7.7,6.7 -1.0,5.3 C -0.5,3.4 -0.5,1.9 -1.4,1.4 C -5.3,1.9 -6.7,1.0 -6.7,0.0 C -6.7,-1.0 -5.3,-1.9 -1.4,-1.4 C -0.5,-1.9 -0.5,-3.4 -1.0,-5.3 Z" fill="url(#thin-cord)" stroke="#24211D" stroke-width="0.85" stroke-linejoin="round"/>
+      <path d="M 1.0,-5.3 C 8.2,-6.2 12.0,-2.9 12.0,0.5 C 12.0,4.3 7.7,6.7 1.0,5.3 C 0.5,3.4 0.5,1.9 1.4,1.4 C 5.3,1.9 6.7,1.0 6.7,0.0 C 6.7,-1.0 5.3,-1.9 1.4,-1.4 C 0.5,-1.9 0.5,-3.4 1.0,-5.3 Z" fill="#E8D7B2" stroke="#24211D" stroke-width="0.85" stroke-linejoin="round"/>
+      <path d="M -2.9,-5.0 C 0.0,-5.4 2.9,-4.4 4.3,-1.7 L 1.0,-1.0 C 0.0,-2.0 -1.4,-2.2 -2.9,-1.7 Z" fill="url(#thin-cord)" stroke="#24211D" stroke-width="0.85" stroke-linejoin="round"/>
+      <path d="M 2.9,5.0 C 0.0,5.4 -2.9,4.4 -4.3,1.7 L -1.0,1.0 C 0.0,2.0 1.4,2.2 2.9,1.7 Z" fill="#E8D7B2" stroke="#24211D" stroke-width="0.85" stroke-linejoin="round"/>
+    </g>
+<g class="callout"><polyline points="154.0,222.0 112.0,194.0" fill="none" stroke="#A62B21" stroke-width="1.1"/><circle cx="154.0" cy="222.0" r="2.2" fill="#A62B21"/><g class="badge-pin"><circle cx="112.0" cy="194.0" r="9.5" fill="#A62B21" stroke="#FFFDF9" stroke-width="2.0"/><text x="112.0" y="197.8" text-anchor="middle" style="font-size:11.2px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">1</text></g></g>
+<g class="callout"><polyline points="244.0,240.0 294.0,208.0" fill="none" stroke="#A62B21" stroke-width="1.1"/><circle cx="244.0" cy="240.0" r="2.2" fill="#A62B21"/><g class="badge-pin"><circle cx="294.0" cy="208.0" r="9.5" fill="#A62B21" stroke="#FFFDF9" stroke-width="2.0"/><text x="294.0" y="211.8" text-anchor="middle" style="font-size:11.2px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">2</text></g></g>
+<g class="callout"><polyline points="238.0,258.0 294.0,266.0" fill="none" stroke="#2B4C65" stroke-width="1.1"/><circle cx="238.0" cy="258.0" r="2.2" fill="#2B4C65"/><g class="badge-pin"><circle cx="294.0" cy="266.0" r="9.5" fill="#2B4C65" stroke="#FFFDF9" stroke-width="2.0"/><text x="294.0" y="269.8" text-anchor="middle" style="font-size:11.2px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">3</text></g></g>
+<g class="callout"><polyline points="212.0,322.0 290.0,344.0" fill="none" stroke="#2B4C65" stroke-width="1.1"/><circle cx="212.0" cy="322.0" r="2.2" fill="#2B4C65"/><g class="badge-pin"><circle cx="290.0" cy="344.0" r="9.5" fill="#2B4C65" stroke="#FFFDF9" stroke-width="2.0"/><text x="290.0" y="347.8" text-anchor="middle" style="font-size:11.2px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">4</text></g></g>
+</svg>

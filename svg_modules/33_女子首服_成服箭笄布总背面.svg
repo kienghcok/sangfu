@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="884 142 212 330" width="212" height="330" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, SimSun, serif">
+  <defs>
+    <style>
+      text { font-family: "Noto Serif CJK SC", "Noto Serif SC", "Songti SC", "SimSun", serif; }
+      .title { font-size: 22px; font-weight: 700; fill: #24211D; letter-spacing: 1px; }
+      .subtitle { font-size: 12px; fill: #5C5549; }
+      .badge-text { font-size: 12px; font-weight: 700; fill: #FAF7F0; letter-spacing: 1px; }
+      .sec-title { font-size: 14.5px; font-weight: 700; fill: #24211D; }
+      .sec-sub { font-size: 11px; fill: #6B6356; }
+      .label-b { font-size: 11.5px; font-weight: 700; fill: #24211D; }
+      .label { font-size: 10.8px; fill: #3E3931; }
+      .label-sm { font-size: 9.8px; fill: #5C5549; }
+      .dim-r { font-size: 10.2px; font-weight: 700; fill: #A62B21; }
+      .dim-b { font-size: 10.2px; font-weight: 700; fill: #2B4C65; }
+      .dim-k { font-size: 10.2px; font-weight: 700; fill: #3E3931; }
+      .note-title { font-size: 11.5px; font-weight: 700; fill: #A62B21; }
+      .note-text { font-size: 10.6px; fill: #4A443A; }
+    </style>
+    <pattern id="hemp-base" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#F2EBDC"/>
+      <path d="M 0 4 L 8 4 M 4 0 L 4 8" stroke="#E0D5BE" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="hemp-heavy" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#E3D5B8"/>
+      <path d="M 0 3.5 L 7 3.5 M 3.5 0 L 3.5 7" stroke="#CEBC99" stroke-width="0.8"/>
+    </pattern>
+    <linearGradient id="hemp-fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ECE3CE" stop-opacity="1"/>
+      <stop offset="70%" stop-color="#ECE3CE" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FFFDF9" stop-opacity="0"/>
+    </linearGradient>
+    <marker id="arr-r-e" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 7.5 4 L 0 6.5 Z" fill="#A62B21"/>
+    </marker>
+    <marker id="arr-r-s" viewBox="0 0 8 8" refX="1" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 8 1.5 L 0.5 4 L 8 6.5 Z" fill="#A62B21"/>
+    </marker>
+  </defs>
+  <rect x="884" y="142" width="212" height="330" fill="#FFFDF9"/>
+      <!-- 柔和渐隐肩部（穿三升粗麻衰服） -->
+    <path d="M 905,418 C 913,372 941,358 963,352 L 966,318 L 1008,318 L 1011,352 C 1033,358 1061,372 1069,418 Z" fill="url(#hemp-fade)" stroke="none"/>
+    <path d="M 905,416 C 913,372 941,358 963,352 M 1011,352 C 1033,358 1061,372 1069,416" fill="none" stroke="#6B6356" stroke-width="1.1"/>
+    <path d="M 961,351 Q 987,361 1013,351" fill="none" stroke="#8C7A5B" stroke-width="1.6"/>
+    <!-- 背面后颈略显麻布格纹 -->
+    <path d="M 919,372 Q 987,386 1055,372 M 913,392 Q 987,404 1061,392" fill="none" stroke="#D5C8AE" stroke-width="0.8"/>
+
+    <!-- 双耳与后脑头发 (与图一完全一致) -->
+    <path d="M 938,256 C 930,258 931,280 939,284" fill="#F6F1E6" stroke="#6B6356" stroke-width="1"/>
+    <path d="M 1036,256 C 1044,258 1043,280 1035,284" fill="#F6F1E6" stroke="#6B6356" stroke-width="1"/>
+    <ellipse cx="987" cy="258" rx="50" ry="64" fill="#423D37" stroke="#24211D" stroke-width="1.2"/>
+
+    <!-- 斩衰箭笄：严格 1尺 = 150px (x=912..1062，篠竹带节、无雕饰) -->
+    <polygon points="912,248 924,245 1062,245 1062,251 924,251" fill="#D5BE88" stroke="#24211D" stroke-width="1.2"/>
+    <line x1="950" y1="245" x2="950" y2="251" stroke="#7A6538" stroke-width="1.4"/>
+    <line x1="1028" y1="245" x2="1028" y2="251" stroke="#7A6538" stroke-width="1.4"/>
+
+    <!-- 露出发髻（无纚） -->
+    <circle cx="987" cy="248" r="22" fill="#322E29" stroke="#24211D" stroke-width="1.3"/>
+    <path d="M 973,241 Q 987,235 1001,241 M 971,252 Q 987,246 1003,252" fill="none" stroke="#6E675E" stroke-width="0.9"/>
+
+    <!-- 斩衰六升布总垂带：严格 6寸 = 90px (y=274..364，带麻布折痕与不缉散须！) -->
+    <path d="M 968,262 C 970,269 976,273 983,274 L 991,274 C 998,273 1004,269 1006,262 L 1002,259 C 999,264 994,267 987,267 C 980,267 975,264 972,259 Z" fill="#D5C4A1" stroke="#24211D" stroke-width="1.05"/>
+    <path d="M 977,274 L 985,274 C 984,304 983,334 981,364 L 969,364 C 972,334 975,304 977,274 Z" fill="url(#hemp-base)" stroke="#24211D" stroke-width="1.1"/>
+    <path d="M 989,274 L 997,274 C 999,304 1002,334 1005,364 L 993,364 C 991,334 990,304 989,274 Z" fill="url(#hemp-heavy)" stroke="#24211D" stroke-width="1.1"/>
+    <path d="M 980,282 L 975,362 M 994,282 L 999,362" stroke="#B5A482" stroke-width="0.8"/>
+    <!-- 不缉毛边散须 -->
+    <path d="M 970,364 L 969,370 M 974,364 L 974,371 M 978,364 L 979,370 M 995,364 L 994,370 M 999,364 L 999,371 M 1003,364 L 1004,370" stroke="#A62B21" stroke-width="0.9" stroke-linecap="round"/>
+    <!-- 立体封闭双领互扣布总平结 -->
+    <g transform="translate(987.0,272.0)">
+
+      <!-- 内层互穿底股（略深，示立体景深） -->
+      <path d="M -8.1,-5.2 C -2.3,-7.0 3.5,-7.0 8.7,-4.6 L 7.0,0.6 C 2.3,-1.2 -2.3,-1.2 -7.0,0.6 Z" fill="#CBB996" stroke="#24211D" stroke-width="0.85" stroke-linejoin="round"/>
+      <path d="M -8.1,5.2 C -2.3,7.0 3.5,7.0 8.7,4.6 L 7.0,-0.6 C 2.3,1.2 -2.3,1.2 -7.0,-0.6 Z" fill="#CBB996" stroke="#24211D" stroke-width="0.85" stroke-linejoin="round"/>
+
+      <!-- 左领环（饱满U形抱合，压过上股、包住下股） -->
+      <path d="M -1.2,-6.4 C -9.9,-7.5 -14.5,-3.5 -14.5,0.6 C -14.5,5.2 -9.3,8.1 -1.2,6.4 C -0.6,4.1 -0.6,2.3 -1.7,1.7 C -6.4,2.3 -8.1,1.2 -8.1,0.0 C -8.1,-1.2 -6.4,-2.3 -1.7,-1.7 C -0.6,-2.3 -0.6,-4.1 -1.2,-6.4 Z" fill="url(#hemp-base)" stroke="#24211D" stroke-width="0.85" stroke-linejoin="round"/>
+      <!-- 左领立体折痕 -->
+      <path d="M -11.0,-2.9 C -12.2,-0.6 -12.2,2.3 -10.4,4.1" fill="none" stroke="#24211D" stroke-width="0.60" opacity="0.45" stroke-linecap="round"/>
+
+      <!-- 右领环（对称互锁抱合） -->
+      <path d="M 1.2,-6.4 C 9.9,-7.5 14.5,-3.5 14.5,0.6 C 14.5,5.2 9.3,8.1 1.2,6.4 C 0.6,4.1 0.6,2.3 1.7,1.7 C 6.4,2.3 8.1,1.2 8.1,0.0 C 8.1,-1.2 6.4,-2.3 1.7,-1.7 C 0.6,-2.3 0.6,-4.1 1.2,-6.4 Z" fill="url(#hemp-heavy)" stroke="#24211D" stroke-width="0.85" stroke-linejoin="round"/>
+      <!-- 右领立体折痕 -->
+      <path d="M 11.0,-2.9 C 12.2,-0.6 12.2,2.3 10.4,4.1" fill="none" stroke="#24211D" stroke-width="0.60" opacity="0.45" stroke-linecap="round"/>
+
+      <!-- 中心互扣咬合压段（明确左压右、右压左的真实方结交替拓扑） -->
+      <path d="M -3.5,-6.1 C 0.0,-6.5 3.5,-5.3 5.2,-2.0 L 1.2,-1.2 C 0.0,-2.4 -1.7,-2.6 -3.5,-2.1 Z" fill="url(#hemp-base)" stroke="#24211D" stroke-width="0.85" stroke-linejoin="round"/>
+      <path d="M 3.5,6.1 C 0.0,6.5 -3.5,5.3 -5.2,2.0 L -1.2,1.2 C 0.0,2.4 1.7,2.6 3.5,2.1 Z" fill="url(#hemp-heavy)" stroke="#24211D" stroke-width="0.85" stroke-linejoin="round"/>
+    </g>
+
+    <!-- 吉总原长基准虚线 (y=454，严格与图一吉总底端平齐！) -->
+    <line x1="961" y1="454" x2="1013" y2="454" stroke="#2B4C65" stroke-width="0.9" stroke-dasharray="3,2"/>
+<line x1="912" y1="164" x2="1062" y2="164" stroke="#A62B21" stroke-width="1.0" marker-start="url(#arr-r-s)" marker-end="url(#arr-r-e)"/>
+<text x="987.0" y="158.0" text-anchor="middle" style="font-size:12.0px;font-weight:700;fill:#A62B21;paint-order:stroke;stroke:#FFFDF9;stroke-width:3.2px;stroke-linejoin:round;">1尺</text>
+<line x1="1020" y1="274" x2="1020" y2="364" stroke="#A62B21" stroke-width="1.0" marker-start="url(#arr-r-s)" marker-end="url(#arr-r-e)"/>
+<text x="1028.0" y="322.0" text-anchor="start" style="font-size:11.5px;font-weight:700;fill:#A62B21;paint-order:stroke;stroke:#FFFDF9;stroke-width:3.2px;stroke-linejoin:round;">6寸</text>
+<g class="callout"><polyline points="966.0,235.0 908.0,206.0" fill="none" stroke="#A62B21" stroke-width="1.1"/><circle cx="966.0" cy="235.0" r="2.2" fill="#A62B21"/><g class="badge-pin"><circle cx="908.0" cy="206.0" r="9.5" fill="#A62B21" stroke="#FFFDF9" stroke-width="2.0"/><text x="908.0" y="209.8" text-anchor="middle" style="font-size:11.2px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">1</text></g></g>
+<g class="callout"><polyline points="1058.0,246.0 1076.0,212.0" fill="none" stroke="#A62B21" stroke-width="1.1"/><circle cx="1058.0" cy="246.0" r="2.2" fill="#A62B21"/><g class="badge-pin"><circle cx="1076.0" cy="212.0" r="9.5" fill="#A62B21" stroke="#FFFDF9" stroke-width="2.0"/><text x="1076.0" y="215.8" text-anchor="middle" style="font-size:11.2px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">2</text></g></g>
+<g class="callout"><polyline points="1002.0,272.0 1068.0,272.0" fill="none" stroke="#A62B21" stroke-width="1.1"/><circle cx="1002.0" cy="272.0" r="2.2" fill="#A62B21"/><g class="badge-pin"><circle cx="1068.0" cy="272.0" r="9.5" fill="#A62B21" stroke="#FFFDF9" stroke-width="2.0"/><text x="1068.0" y="275.8" text-anchor="middle" style="font-size:11.2px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">3</text></g></g>
+<g class="callout"><polyline points="1012.0,454.0 1054.0,454.0" fill="none" stroke="#2B4C65" stroke-width="1.1"/><circle cx="1012.0" cy="454.0" r="2.2" fill="#2B4C65"/><g class="badge-pin"><circle cx="1054.0" cy="454.0" r="9.0" fill="#2B4C65" stroke="#FFFDF9" stroke-width="2.0"/><text x="1054.0" y="457.6" text-anchor="middle" style="font-size:10.6px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">4</text></g></g>
+</svg>

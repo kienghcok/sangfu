@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="822 340 330 96" width="330" height="96" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, SimSun, serif">
+  <defs>
+    <style>
+      text { font-family: "Noto Serif CJK SC", "Noto Serif SC", "Songti SC", "SimSun", serif; }
+      .title { font-size: 22px; font-weight: 700; fill: #24211D; letter-spacing: 1px; }
+      .subtitle { font-size: 12px; fill: #5C5549; }
+      .badge-text { font-size: 12px; font-weight: 700; fill: #FAF7F0; letter-spacing: 1px; }
+      .sec-title { font-size: 14.5px; font-weight: 700; fill: #24211D; }
+      .sec-sub { font-size: 11px; fill: #6B6356; }
+      .label-b { font-size: 11.5px; font-weight: 700; fill: #24211D; }
+      .label { font-size: 10.8px; fill: #3E3931; }
+      .label-sm { font-size: 9.8px; fill: #5C5549; }
+      .dim-r { font-size: 10.2px; font-weight: 700; fill: #A62B21; }
+      .dim-b { font-size: 10.2px; font-weight: 700; fill: #2B4C65; }
+      .dim-k { font-size: 10.2px; font-weight: 700; fill: #3E3931; }
+      .note-title { font-size: 11.5px; font-weight: 700; fill: #A62B21; }
+      .note-text { font-size: 10.6px; fill: #4A443A; }
+    </style>
+    <pattern id="jiaodai-braid" width="9" height="9" patternUnits="userSpaceOnUse">
+      <rect width="9" height="9" fill="#C9AF7C"/>
+      <path d="M -2,7 L 7,-2 M 2,11 L 11,2" stroke="#6B532D" stroke-width="1.4"/>
+      <path d="M 0,9 L 9,0" stroke="#EFE1C2" stroke-width="0.95"/>
+    </pattern>
+    <linearGradient id="band-shade-v" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF9EB" stop-opacity="0.32"/>
+      <stop offset="45%" stop-color="#D5BE90" stop-opacity="0.0"/>
+      <stop offset="100%" stop-color="#3E2F18" stop-opacity="0.34"/>
+    </linearGradient>
+    <marker id="arr-r-e" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 7.5 4 L 0 6.5 Z" fill="#A62B21"/>
+    </marker>
+    <marker id="arr-b-e" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 7.5 4 L 0 6.5 Z" fill="#2B4C65"/>
+    </marker>
+  </defs>
+  <rect x="822" y="340" width="330" height="96" fill="#FFFDF9"/>
+      <!-- ① 左侧中屈合绞双股绳身 -->
+    <path d="M 832,366 L 892,366 L 892,382 L 832,382 Z" fill="url(#jiaodai-braid)" stroke="#24211D" stroke-width="1.3"/>
+    <path d="M 832,366 L 892,366 L 892,382 L 832,382 Z" fill="url(#band-shade-v)" stroke="none"/>
+    <!-- ② 饱满封闭立体「彄子」套环（清晰中空穿孔） -->
+    <path d="M 892,362 C 930,355 954,361 954,374 C 954,387 930,393 892,386 L 894,378 C 923,382 941,379 941,374 C 941,369 923,366 894,370 Z" fill="url(#jiaodai-braid)" stroke="#24211D" stroke-width="1.3" stroke-linejoin="round"/>
+    <!-- ③ 环颈捆扎束环（三道细绳紧扎） -->
+    <rect x="884" y="362" width="11" height="24" rx="2" fill="#D5BC84" stroke="#24211D" stroke-width="1.15"/>
+    <line x1="888" y1="363" x2="888" y2="385" stroke="#5E4A2B" stroke-width="0.95"/>
+    <line x1="891.5" y1="363" x2="891.5" y2="385" stroke="#5E4A2B" stroke-width="0.95"/>
+
+    <!-- ④ 右侧主绳段（自右向左穿过彄子孔洞：穿过点准确落在套环右侧内缘） -->
+    <path d="M 1142,367 L 950,367 L 950,381 L 1142,381 Z" fill="url(#jiaodai-braid)" stroke="#24211D" stroke-width="1.3"/>
+    <path d="M 1142,367 L 950,367 L 950,381 L 1142,381 Z" fill="url(#band-shade-v)" stroke="none"/>
+    <!-- ⑤ 从彄子孔内穿出并压过环前缘、斜向下反折拉紧之绳尾（完整立体弯折！） -->
+    <path d="M 926,373 C 934,364 947,363 959,371 C 974,381 990,394 1014,402 L 1007,415 C 982,406 964,392 950,382 C 943,377 936,378 930,382 Z" fill="url(#jiaodai-braid)" stroke="#24211D" stroke-width="1.3" stroke-linejoin="round"/>
+    <path d="M 926,373 C 934,364 947,363 959,371 C 974,381 990,394 1014,402 L 1007,415 C 982,406 964,392 950,382 C 943,377 936,378 930,382 Z" fill="url(#band-shade-v)" stroke="none"/>
+
+    <!-- 步骤引导箭与标注 -->
+    <path d="M 1012,356 Q 966,348 934,362" fill="none" stroke="#A62B21" stroke-width="1.15" marker-end="url(#arr-r-e)"/>
+    
+    <path d="M 976,406 L 1010,418" fill="none" stroke="#2B4C65" stroke-width="1.15" marker-end="url(#arr-b-e)"/>
+    
+<g class="badge-pin"><circle cx="862.0" cy="404.0" r="9.5" fill="#3E3931" stroke="#FFFDF9" stroke-width="2.0"/><text x="862.0" y="407.8" text-anchor="middle" style="font-size:11.2px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">1</text></g>
+<g class="badge-pin"><circle cx="1028.0" cy="354.0" r="9.5" fill="#A62B21" stroke="#FFFDF9" stroke-width="2.0"/><text x="1028.0" y="357.8" text-anchor="middle" style="font-size:11.2px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">2</text></g>
+<g class="badge-pin"><circle cx="1024.0" cy="418.0" r="9.5" fill="#2B4C65" stroke="#FFFDF9" stroke-width="2.0"/><text x="1024.0" y="421.8" text-anchor="middle" style="font-size:11.2px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">3</text></g>
+</svg>

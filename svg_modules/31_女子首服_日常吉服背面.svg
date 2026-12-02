@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="104 142 228 326" width="228" height="326" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, SimSun, serif">
+  <defs>
+    <style>
+      text { font-family: "Noto Serif CJK SC", "Noto Serif SC", "Songti SC", "SimSun", serif; }
+      .title { font-size: 22px; font-weight: 700; fill: #24211D; letter-spacing: 1px; }
+      .subtitle { font-size: 12px; fill: #5C5549; }
+      .badge-text { font-size: 12px; font-weight: 700; fill: #FAF7F0; letter-spacing: 1px; }
+      .sec-title { font-size: 14.5px; font-weight: 700; fill: #24211D; }
+      .sec-sub { font-size: 11px; fill: #6B6356; }
+      .label-b { font-size: 11.5px; font-weight: 700; fill: #24211D; }
+      .label { font-size: 10.8px; fill: #3E3931; }
+      .label-sm { font-size: 9.8px; fill: #5C5549; }
+      .dim-r { font-size: 10.2px; font-weight: 700; fill: #A62B21; }
+      .dim-b { font-size: 10.2px; font-weight: 700; fill: #2B4C65; }
+      .dim-k { font-size: 10.2px; font-weight: 700; fill: #3E3931; }
+      .note-title { font-size: 11.5px; font-weight: 700; fill: #A62B21; }
+      .note-text { font-size: 10.6px; fill: #4A443A; }
+    </style>
+    <pattern id="silk-dark" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="#2B465E"/>
+      <path d="M 0 3 L 6 3" stroke="#395A78" stroke-width="0.7"/>
+    </pattern>
+    <linearGradient id="skin-fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6F1E6" stop-opacity="1"/>
+      <stop offset="72%" stop-color="#F6F1E6" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#FFFDF9" stop-opacity="0"/>
+    </linearGradient>
+    <marker id="arr-b-e" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 7.5 4 L 0 6.5 Z" fill="#2B4C65"/>
+    </marker>
+    <marker id="arr-b-s" viewBox="0 0 8 8" refX="1" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 8 1.5 L 0.5 4 L 8 6.5 Z" fill="#2B4C65"/>
+    </marker>
+  </defs>
+  <rect x="104" y="142" width="228" height="326" fill="#FFFDF9"/>
+      <!-- 柔和渐隐肩部与素色吉服领 -->
+    <path d="M 131,418 C 139,372 167,358 189,352 L 192,318 L 234,318 L 237,352 C 259,358 287,372 295,418 Z" fill="url(#skin-fade)" stroke="none"/>
+    <path d="M 131,416 C 139,372 167,358 189,352 M 237,352 C 259,358 287,372 295,416" fill="none" stroke="#6B6356" stroke-width="1.1"/>
+    <path d="M 185,351 Q 213,362 241,351" fill="none" stroke="#2B4C65" stroke-width="2.4"/>
+
+    <!-- 双耳 (y=256..284，与男子图对齐) -->
+    <path d="M 164,256 C 156,258 157,280 165,284" fill="#F6F1E6" stroke="#6B6356" stroke-width="1"/>
+    <path d="M 262,256 C 270,258 269,280 261,284" fill="#F6F1E6" stroke="#6B6356" stroke-width="1"/>
+    <!-- 后脑头发 (rx=50, ry=64 -> y=194..322) -->
+    <ellipse cx="213" cy="258" rx="50" ry="64" fill="#423D37" stroke="#24211D" stroke-width="1.2"/>
+
+    <!-- 吉笄水平横贯：严格 1尺2寸 = 180px (x=123..303; 右端2寸=30px雕饰笄首 x=273..303) -->
+    <path d="M 123,248 L 273,245 C 280,242 292,240 299,243 C 304,245 304,251 299,253 C 292,256 280,254 273,251 L 123,248 Z" fill="#F8F3E6" stroke="#24211D" stroke-width="1.2"/>
+    <ellipse cx="288" cy="248" rx="6" ry="2.6" fill="none" stroke="#9C8458" stroke-width="0.9"/>
+
+    <!-- 黑缯纚全罩发髻 (cy=248, r=24) -->
+    <circle cx="213" cy="248" r="24" fill="url(#silk-dark)" stroke="#1D3244" stroke-width="1.4"/>
+    <path d="M 197,240 Q 213,233 229,240 M 195,252 Q 213,245 231,252" fill="none" stroke="#4D7194" stroke-width="0.8"/>
+
+    <!-- 吉总垂带（严守 1尺2寸 = 180px，自髻根平结 y=274 自然垂展至 y=454，带素绢垂褶高光！） -->
+    <!-- 绕髻根收束入结之素绢双领 -->
+    <path d="M 193,262 C 195,269 201,273 208,274 L 218,274 C 225,273 231,269 233,262 L 229,259 C 226,264 221,267 213,267 C 205,267 200,264 197,259 Z" fill="#233E54" stroke="#162736" stroke-width="1.05"/>
+    <path d="M 203,274 L 211,274 C 209,334 207,394 205,454 L 193,454 C 196,394 200,334 203,274 Z" fill="#2B4C65" stroke="#162736" stroke-width="1.1"/>
+    <path d="M 215,274 L 223,274 C 226,334 230,394 233,454 L 221,454 C 219,394 217,334 215,274 Z" fill="#355C7A" stroke="#162736" stroke-width="1.1"/>
+    <!-- 垂带立体折褶线 -->
+    <path d="M 206,282 C 204,340 201,398 198,452 M 219,282 C 222,340 225,398 228,452" fill="none" stroke="#5B84A6" stroke-width="0.85" opacity="0.7"/>
+    <!-- 立体封闭双领互扣吉总平结 -->
+    <g transform="translate(213.0,272.0)">
+
+      <!-- 内层互穿底股（略深，示立体景深） -->
+      <path d="M -8.1,-5.2 C -2.3,-7.0 3.5,-7.0 8.7,-4.6 L 7.0,0.6 C 2.3,-1.2 -2.3,-1.2 -7.0,0.6 Z" fill="#1D354A" stroke="#13222E" stroke-width="0.85" stroke-linejoin="round"/>
+      <path d="M -8.1,5.2 C -2.3,7.0 3.5,7.0 8.7,4.6 L 7.0,-0.6 C 2.3,1.2 -2.3,1.2 -7.0,-0.6 Z" fill="#1D354A" stroke="#13222E" stroke-width="0.85" stroke-linejoin="round"/>
+
+      <!-- 左领环（饱满U形抱合，压过上股、包住下股） -->
+      <path d="M -1.2,-6.4 C -9.9,-7.5 -14.5,-3.5 -14.5,0.6 C -14.5,5.2 -9.3,8.1 -1.2,6.4 C -0.6,4.1 -0.6,2.3 -1.7,1.7 C -6.4,2.3 -8.1,1.2 -8.1,0.0 C -8.1,-1.2 -6.4,-2.3 -1.7,-1.7 C -0.6,-2.3 -0.6,-4.1 -1.2,-6.4 Z" fill="#2B4C65" stroke="#13222E" stroke-width="0.85" stroke-linejoin="round"/>
+      <!-- 左领立体折痕 -->
+      <path d="M -11.0,-2.9 C -12.2,-0.6 -12.2,2.3 -10.4,4.1" fill="none" stroke="#13222E" stroke-width="0.60" opacity="0.45" stroke-linecap="round"/>
+
+      <!-- 右领环（对称互锁抱合） -->
+      <path d="M 1.2,-6.4 C 9.9,-7.5 14.5,-3.5 14.5,0.6 C 14.5,5.2 9.3,8.1 1.2,6.4 C 0.6,4.1 0.6,2.3 1.7,1.7 C 6.4,2.3 8.1,1.2 8.1,0.0 C 8.1,-1.2 6.4,-2.3 1.7,-1.7 C 0.6,-2.3 0.6,-4.1 1.2,-6.4 Z" fill="#3B6687" stroke="#13222E" stroke-width="0.85" stroke-linejoin="round"/>
+      <!-- 右领立体折痕 -->
+      <path d="M 11.0,-2.9 C 12.2,-0.6 12.2,2.3 10.4,4.1" fill="none" stroke="#13222E" stroke-width="0.60" opacity="0.45" stroke-linecap="round"/>
+
+      <!-- 中心互扣咬合压段（明确左压右、右压左的真实方结交替拓扑） -->
+      <path d="M -3.5,-6.1 C 0.0,-6.5 3.5,-5.3 5.2,-2.0 L 1.2,-1.2 C 0.0,-2.4 -1.7,-2.6 -3.5,-2.1 Z" fill="#2B4C65" stroke="#13222E" stroke-width="0.85" stroke-linejoin="round"/>
+      <path d="M 3.5,6.1 C 0.0,6.5 -3.5,5.3 -5.2,2.0 L -1.2,1.2 C 0.0,2.4 1.7,2.6 3.5,2.1 Z" fill="#3B6687" stroke="#13222E" stroke-width="0.85" stroke-linejoin="round"/>
+    </g>
+<line x1="123" y1="164" x2="303" y2="164" stroke="#2B4C65" stroke-width="1.0" marker-start="url(#arr-b-s)" marker-end="url(#arr-b-e)"/>
+<text x="213.0" y="158.0" text-anchor="middle" style="font-size:12.0px;font-weight:700;fill:#2B4C65;paint-order:stroke;stroke:#FFFDF9;stroke-width:3.2px;stroke-linejoin:round;">1尺2寸</text>
+<line x1="252" y1="274" x2="252" y2="454" stroke="#2B4C65" stroke-width="1.0" marker-start="url(#arr-b-s)" marker-end="url(#arr-b-e)"/>
+<text x="260.0" y="366.0" text-anchor="start" style="font-size:11.5px;font-weight:700;fill:#2B4C65;paint-order:stroke;stroke:#FFFDF9;stroke-width:3.2px;stroke-linejoin:round;">1尺2寸</text>
+<g class="callout"><polyline points="190.0,234.0 132.0,206.0" fill="none" stroke="#2B4C65" stroke-width="1.1"/><circle cx="190.0" cy="234.0" r="2.2" fill="#2B4C65"/><g class="badge-pin"><circle cx="132.0" cy="206.0" r="9.5" fill="#2B4C65" stroke="#FFFDF9" stroke-width="2.0"/><text x="132.0" y="209.8" text-anchor="middle" style="font-size:11.2px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">1</text></g></g>
+<g class="callout"><polyline points="298.0,244.0 314.0,212.0" fill="none" stroke="#2B4C65" stroke-width="1.1"/><circle cx="298.0" cy="244.0" r="2.2" fill="#2B4C65"/><g class="badge-pin"><circle cx="314.0" cy="212.0" r="9.5" fill="#2B4C65" stroke="#FFFDF9" stroke-width="2.0"/><text x="314.0" y="215.8" text-anchor="middle" style="font-size:11.2px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">2</text></g></g>
+<g class="callout"><polyline points="228.0,272.0 288.0,272.0" fill="none" stroke="#2B4C65" stroke-width="1.1"/><circle cx="228.0" cy="272.0" r="2.2" fill="#2B4C65"/><g class="badge-pin"><circle cx="288.0" cy="272.0" r="9.5" fill="#2B4C65" stroke="#FFFDF9" stroke-width="2.0"/><text x="288.0" y="275.8" text-anchor="middle" style="font-size:11.2px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">3</text></g></g>
+</svg>

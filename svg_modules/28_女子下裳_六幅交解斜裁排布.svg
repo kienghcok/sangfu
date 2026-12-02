@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="48 662 480 182" width="480" height="182" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, SimSun, serif">
+  <defs>
+    <style>
+      text { font-family: "Noto Serif CJK SC", "Noto Serif SC", "Songti SC", "SimSun", serif; }
+      .title { font-size: 22px; font-weight: 700; fill: #24211D; letter-spacing: 1px; }
+      .subtitle { font-size: 12px; fill: #5C5549; }
+      .badge-text { font-size: 12px; font-weight: 700; fill: #FAF7F0; letter-spacing: 1px; }
+      .sec-title { font-size: 15px; font-weight: 700; fill: #24211D; }
+      .sec-sub { font-size: 11.5px; fill: #6B6356; }
+      .label-b { font-size: 12px; font-weight: 700; fill: #24211D; }
+      .label { font-size: 11px; fill: #3E3931; }
+      .label-sm { font-size: 10px; fill: #5C5549; }
+      .dim-r { font-size: 10.5px; font-weight: 700; fill: #A62B21; }
+      .dim-b { font-size: 10.5px; font-weight: 700; fill: #2B4C65; }
+      .dim-k { font-size: 10.5px; font-weight: 700; fill: #3E3931; }
+      .note-title { font-size: 12px; font-weight: 700; fill: #A62B21; }
+      .note-text { font-size: 11px; fill: #4A443A; }
+    </style>
+    <pattern id="hemp-base" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#F2EBDC"/>
+      <path d="M 0 4 L 8 4 M 4 0 L 4 8" stroke="#E0D5BE" stroke-width="0.7"/>
+    </pattern>
+  </defs>
+  <rect x="48" y="662" width="480" height="182" fill="#FFFDF9"/>
+  <rect x="64" y="678" width="58" height="126" fill="url(#hemp-base)" stroke="#2B4C65" stroke-width="1.3"/><line x1="85" y1="678" x2="101" y2="804" stroke="#A62B21" stroke-width="1.5" stroke-dasharray="4,2"/><rect x="138" y="678" width="58" height="126" fill="url(#hemp-base)" stroke="#2B4C65" stroke-width="1.3"/><line x1="159" y1="678" x2="175" y2="804" stroke="#A62B21" stroke-width="1.5" stroke-dasharray="4,2"/><rect x="212" y="678" width="58" height="126" fill="url(#hemp-base)" stroke="#2B4C65" stroke-width="1.3"/><line x1="233" y1="678" x2="249" y2="804" stroke="#A62B21" stroke-width="1.5" stroke-dasharray="4,2"/><rect x="306" y="678" width="58" height="126" fill="url(#hemp-base)" stroke="#2B4C65" stroke-width="1.3"/><line x1="343" y1="678" x2="327" y2="804" stroke="#A62B21" stroke-width="1.5" stroke-dasharray="4,2"/><rect x="380" y="678" width="58" height="126" fill="url(#hemp-base)" stroke="#2B4C65" stroke-width="1.3"/><line x1="417" y1="678" x2="401" y2="804" stroke="#A62B21" stroke-width="1.5" stroke-dasharray="4,2"/><rect x="454" y="678" width="58" height="126" fill="url(#hemp-base)" stroke="#2B4C65" stroke-width="1.3"/><line x1="491" y1="678" x2="475" y2="804" stroke="#A62B21" stroke-width="1.5" stroke-dasharray="4,2"/>
+<text x="170.0" y="828.0" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#2B4C65;paint-order:stroke;stroke:#FFFDF9;stroke-width:3.2px;stroke-linejoin:round;">前3幅 → 6片</text>
+<text x="412.0" y="828.0" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#2B4C65;paint-order:stroke;stroke:#FFFDF9;stroke-width:3.2px;stroke-linejoin:round;">后3幅 → 6片</text>
+<g class="badge-pin"><circle cx="93.0" cy="740.0" r="10.5" fill="#2B4C65" stroke="#FFFDF9" stroke-width="2.0"/><text x="93.0" y="744.2" text-anchor="middle" style="font-size:12.4px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">1</text></g>
+<g class="badge-pin"><circle cx="335.0" cy="740.0" r="10.5" fill="#A62B21" stroke="#FFFDF9" stroke-width="2.0"/><text x="335.0" y="744.2" text-anchor="middle" style="font-size:12.4px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">2</text></g>
+<g class="badge-pin"><circle cx="170.0" cy="740.0" r="10.0" fill="#A62B21" stroke="#FFFDF9" stroke-width="2.0"/><text x="170.0" y="744.0" text-anchor="middle" style="font-size:11.8px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">3</text></g>
+</svg>

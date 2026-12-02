@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="414 316 114 58" width="114" height="58" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, SimSun, serif">
+  <defs>
+    <style>
+      text { font-family: "Noto Serif CJK SC", "Noto Serif SC", "Songti SC", "SimSun", serif; }
+      .title { font-size: 22px; font-weight: 700; fill: #24211D; letter-spacing: 1px; }
+      .subtitle { font-size: 12px; fill: #5C5549; }
+      .badge-text { font-size: 12px; font-weight: 700; fill: #FAF7F0; letter-spacing: 1px; }
+      .sec-title { font-size: 15px; font-weight: 700; fill: #24211D; }
+      .sec-sub { font-size: 11.5px; fill: #6B6356; }
+      .label-b { font-size: 12px; font-weight: 700; fill: #24211D; }
+      .label { font-size: 11px; fill: #3E3931; }
+      .label-sm { font-size: 10px; fill: #5C5549; }
+      .dim-r { font-size: 10.5px; font-weight: 700; fill: #A62B21; }
+      .dim-b { font-size: 10.5px; font-weight: 700; fill: #2B4C65; }
+      .dim-k { font-size: 10.5px; font-weight: 700; fill: #3E3931; }
+      .note-title { font-size: 12px; font-weight: 700; fill: #A62B21; }
+      .note-text { font-size: 11px; fill: #4A443A; }
+    </style>
+  </defs>
+  <rect x="414" y="316" width="114" height="58" fill="#FFFDF9"/>
+      <!-- 规整麻底 -->
+    <rect x="422" y="356" width="74" height="9" rx="2" fill="#D4CBB7" stroke="#2B4C65" stroke-width="1.1"/>
+    <!-- 麻布鞋帮向下接底，沿繶缝向内翻折藏于底面内侧并缝牢 -->
+    <path d="M 482,322 L 482,354 C 482,356 479,356 476,356 L 448,356" fill="none" stroke="#2B4C65" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 482,322 L 482,354 C 482,356 479,356 476,356 L 448,356" fill="none" stroke="#FAF6EE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- 繶缝压线（鞋底与内折帮沿缝合红蓝针迹） -->
+    <line x1="454" y1="351" x2="454" y2="366" stroke="#2B4C65" stroke-width="1.2" stroke-dasharray="2,1.5"/>
+    <line x1="468" y1="351" x2="468" y2="366" stroke="#2B4C65" stroke-width="1.2" stroke-dasharray="2,1.5"/>
+    <circle cx="484" cy="356" r="2.2" fill="#2B4C65"/>
+    
+    
+<g class="badge-pin"><circle cx="446.0" cy="336.0" r="8.0" fill="#2B4C65" stroke="#FFFDF9" stroke-width="2.0"/><text x="446.0" y="339.2" text-anchor="middle" style="font-size:9.4px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">1</text></g>
+<g class="badge-pin"><circle cx="508.0" cy="354.0" r="8.0" fill="#2B4C65" stroke="#FFFDF9" stroke-width="2.0"/><text x="508.0" y="357.2" text-anchor="middle" style="font-size:9.4px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">2</text></g>
+</svg>

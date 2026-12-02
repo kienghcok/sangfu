@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="68 166 232 136" width="232" height="136" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, SimSun, serif">
+  <defs>
+    <style>
+      text { font-family: "Noto Serif CJK SC", "Noto Serif SC", "Songti SC", "SimSun", serif; }
+      .title { font-size: 22px; font-weight: 700; fill: #24211D; letter-spacing: 1px; }
+      .subtitle { font-size: 12px; fill: #5C5549; }
+      .badge-text { font-size: 12px; font-weight: 700; fill: #FAF7F0; letter-spacing: 1px; }
+      .sec-title { font-size: 15px; font-weight: 700; fill: #24211D; }
+      .sec-sub { font-size: 11.5px; fill: #6B6356; }
+      .label-b { font-size: 12px; font-weight: 700; fill: #24211D; }
+      .label { font-size: 11px; fill: #3E3931; }
+      .label-sm { font-size: 10px; fill: #5C5549; }
+      .dim-r { font-size: 10.5px; font-weight: 700; fill: #A62B21; }
+      .dim-b { font-size: 10.5px; font-weight: 700; fill: #2B4C65; }
+      .dim-k { font-size: 10.5px; font-weight: 700; fill: #3E3931; }
+      .note-title { font-size: 12px; font-weight: 700; fill: #A62B21; }
+      .note-text { font-size: 11px; fill: #4A443A; }
+    </style>
+    <pattern id="straw-coarse" width="10" height="7" patternUnits="userSpaceOnUse">
+      <rect width="10" height="7" fill="#E3CE9E"/>
+      <path d="M 0,3.5 L 10,3.5 M 0,0 L 5,3.5 L 0,7 M 5,0 L 10,3.5 L 5,7" stroke="#A68B56" stroke-width="0.85" fill="none"/>
+    </pattern>
+    <pattern id="sole-braid" width="8" height="6" patternUnits="userSpaceOnUse">
+      <rect width="8" height="6" fill="#C9AF7A"/>
+      <path d="M -1,6 L 4,0 M 3,6 L 8,0" stroke="#785F34" stroke-width="1.05"/>
+    </pattern>
+    <linearGradient id="cavity-straw" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8B286"/>
+      <stop offset="100%" stop-color="#EFE5CD"/>
+    </linearGradient>
+    <linearGradient id="toe-hollow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3E3222"/>
+      <stop offset="65%" stop-color="#6B583E"/>
+      <stop offset="100%" stop-color="#A8926C"/>
+    </linearGradient>
+  </defs>
+  <rect x="68" y="166" width="232" height="136" fill="#FFFDF9"/>
+      <g id="shoe-jianju" transform="translate(46,152)">
+      <!-- 地面淡影 -->
+      <ellipse cx="132" cy="126" rx="84" ry="8" fill="#E6DEC9" fill-opacity="0.72"/>
+
+      <!-- ① 独立厚实盘编菅草底（清晰承重厚度 10px，前端随翘头上兜） -->
+      <path d="M 43,102 C 55,111 73,116 96,118 C 134,120 174,119 202,113 C 210,111 215,107 216,102 L 216,111 C 215,116 210,120 202,122 C 174,128 134,129 96,127 C 72,125 53,119 42,110 Z" fill="url(#sole-braid)" stroke="#24211D" stroke-width="1.25" stroke-linejoin="round"/>
+      <!-- 双层草底中缝 -->
+      <path d="M 44,106 C 56,115 74,120 96,122 C 134,124 174,123 202,117 C 210,115 214,112 215,107" fill="none" stroke="#634E29" stroke-width="0.8"/>
+
+      <!-- ② 远侧浅口直墙内壁 + 屦腔内底（敞口可见） -->
+      <path d="M 94,76 C 126,71 168,70 198,73 C 208,74 214,78 215,84 L 215,103 C 186,109 130,110 90,104 Z" fill="url(#cavity-straw)" stroke="#24211D" stroke-width="1.15" stroke-linejoin="round"/>
+      <!-- 远侧内壁草辫竖勒纹 -->
+      <path d="M 114,74 L 114,96 M 132,72 L 132,95 M 150,72 L 150,95 M 168,72 L 168,95 M 186,73 L 186,96 M 202,75 L 202,96" stroke="#8C7348" stroke-width="0.8" stroke-opacity="0.8"/>
+      <!-- 远侧口缘厚编边 -->
+      <path d="M 94,76 C 126,71 168,70 198,73 C 208,74 214,78 215,84 L 215,89 C 212,83 206,79 197,78 C 168,75 126,76 94,81 Z" fill="#D9C18D" stroke="#24211D" stroke-width="1.05" stroke-linejoin="round"/>
+      <!-- 远侧草编「屦耳」（系带草襻） -->
+      <path d="M 140,73 C 140,65 150,65 150,73" fill="none" stroke="#24211D" stroke-width="3.2" stroke-linecap="round"/>
+      <path d="M 140,73 C 140,65 150,65 150,73" fill="none" stroke="#E3CE9E" stroke-width="1.5" stroke-linecap="round"/>
+
+      <!-- 屦腔内底（浅草席编底，向左侧伸入包趾空腔） -->
+      <path d="M 86,97 C 118,92 164,92 199,96 C 203,98 203,103 196,106 C 166,110 120,111 86,106 Z" fill="#DFCA9C" stroke="#6E5830" stroke-width="0.9"/>
+      <path d="M 114,96 L 124,105 M 132,95 L 142,106 M 150,95 L 160,106 M 168,95 L 178,105 M 184,96 L 192,104" stroke="#9C8458" stroke-width="0.8"/>
+
+      <!-- ③ 包趾空腔深色阴影（严格收于前帮拱顶下，展现真实包趾立体内腔） -->
+      <path d="M 84,77 C 95,75 103,79 104,91 C 105,101 98,108 86,108 L 78,102 Z" fill="url(#toe-hollow)" stroke="#24211D" stroke-width="0.95"/>
+      <!-- 远侧前帮拱口内缘高光 -->
+      <path d="M 96,76 C 102,80 105,89 102,100" fill="none" stroke="#8C7348" stroke-width="0.85" stroke-dasharray="2.5,2"/>
+
+      <!-- ④ 前端双瓣高翘头 ＋ 向后弧拱覆趾前帮（非实心竖板！立体围合包趾） -->
+      <path d="M 43,102 C 41,87 38,70 34,55 C 43,49 52,49 59,55 C 65,47 75,45 83,50 C 90,56 97,65 103,75 C 95,73 89,78 88,89 C 87,99 88,109 92,118 C 72,116 55,111 43,102 Z" fill="url(#straw-coarse)" stroke="#24211D" stroke-width="1.35" stroke-linejoin="round"/>
+      <!-- 前帮覆趾口缘厚草辫滚边（拱形开口边，清楚交代包趾厚度） -->
+      <path d="M 103,75 C 95,73 89,78 88,89 C 87,96 88,102 90,108" fill="none" stroke="#24211D" stroke-width="3.4" stroke-linecap="round"/>
+      <path d="M 103,75 C 95,73 89,78 88,89 C 87,96 88,102 90,108" fill="none" stroke="#D9C18D" stroke-width="1.7" stroke-linecap="round"/>
+      <!-- 翘头中脊与覆趾人字草辫编纹 -->
+      <path d="M 59,55 C 60,70 62,88 66,108" fill="none" stroke="#6E5830" stroke-width="1.05"/>
+      <path d="M 47,55 C 48,70 50,86 54,102 M 73,50 C 75,65 78,82 81,101" fill="none" stroke="#8C7348" stroke-width="0.85"/>
+      <path d="M 50,65 L 59,71 L 70,64 M 52,77 L 61,83 L 73,76 M 54,89 L 63,95 L 76,88" fill="none" stroke="#8C7348" stroke-width="0.85"/>
+      <!-- 翘头双瓣口缘线 -->
+      <path d="M 37,58 C 45,53 52,53 59,59 C 65,51 74,50 82,55" fill="none" stroke="#6E5830" stroke-width="0.85" stroke-dasharray="2.5,1.8"/>
+
+      <!-- ⑤ 近侧浅口直墙（顺接前帮底部与后跟，横盘草辫＋竖向勒缝） -->
+      <path d="M 88,92 C 116,99 162,101 198,96 C 208,94 214,89 215,83 L 215,103 C 213,108 207,111 198,113 C 162,118 118,119 90,116 Z" fill="url(#straw-coarse)" stroke="#24211D" stroke-width="1.3" stroke-linejoin="round"/>
+      <!-- 近侧口缘厚编边 -->
+      <path d="M 88,92 C 116,99 162,101 198,96 C 208,94 214,89 215,83 L 215,89 C 213,94 207,99 198,101 C 162,106 116,104 88,97 Z" fill="#D9C18D" stroke="#24211D" stroke-width="1.05" stroke-linejoin="round"/>
+      <!-- 近侧墙面盘编横条纹与竖向勒经线 -->
+      <path d="M 89,106 C 118,112 162,113 198,108 C 207,107 212,103 215,99" fill="none" stroke="#6E5830" stroke-width="0.85"/>
+      <path d="M 106,99 L 106,116 M 124,101 L 124,117 M 142,102 L 142,118 M 160,102 L 160,117 M 178,101 L 178,116 M 196,99 L 196,113 M 207,95 L 207,109" stroke="#8C7348" stroke-width="0.85"/>
+
+      <!-- ⑥ 近侧「屦耳」与粗草/麻绳「綦」（跨越脚背固定，力学真实可穿！） -->
+      <path d="M 128,99 C 128,91 138,91 138,100" fill="none" stroke="#24211D" stroke-width="3.2" stroke-linecap="round"/>
+      <path d="M 128,99 C 128,91 138,91 138,100" fill="none" stroke="#E3CE9E" stroke-width="1.5" stroke-linecap="round"/>
+      <!-- 粗麻绳綦自远侧屦耳(145,69)跨过脚背至近侧屦耳(133,95)打结垂落 -->
+      <path d="M 145,70 C 138,76 135,84 133,95" fill="none" stroke="#24211D" stroke-width="3.8" stroke-linecap="round"/>
+      <path d="M 145,70 C 138,76 135,84 133,95" fill="none" stroke="#DECBA4" stroke-width="2.0" stroke-linecap="round"/>
+      <!-- 系带轻结与垂尾 -->
+      <path d="M 134,85 C 126,90 120,98 115,107 M 136,84 C 142,92 148,100 153,108" fill="none" stroke="#24211D" stroke-width="3.2" stroke-linecap="round"/>
+      <path d="M 134,85 C 126,90 120,98 115,107 M 136,84 C 142,92 148,100 153,108" fill="none" stroke="#E8D6B0" stroke-width="1.6" stroke-linecap="round"/>
+      <circle cx="136" cy="84" r="3.2" fill="#DECBA4" stroke="#24211D" stroke-width="1.1"/>
+
+      <!-- ⑦ 真实同材质「外纳」翻结草头（从草帮底沿编缝反穿打结、自然垂散草须，非红色虫足！） -->
+      <g stroke-linecap="round">
+        <!-- 外纳收结 1（前帮底沿） -->
+        <path d="M 96,115 C 94,119 92,122 89,125 M 98,116 C 98,120 97,123 96,126" stroke="#785F34" stroke-width="1.15"/>
+        <ellipse cx="97" cy="116" rx="3.4" ry="2.2" fill="#D5BC84" stroke="#3E3222" stroke-width="1.05"/>
+        <!-- 外纳收结 2（中腰底沿） -->
+        <path d="M 146,118 C 145,122 143,125 141,128 M 149,118 C 150,122 151,125 153,128" stroke="#785F34" stroke-width="1.15"/>
+        <ellipse cx="147" cy="118" rx="3.5" ry="2.2" fill="#D5BC84" stroke="#3E3222" stroke-width="1.05"/>
+        <!-- 外纳收结 3（后腰底沿） -->
+        <path d="M 188,114 C 188,118 187,121 186,124 M 191,114 C 193,117 195,120 197,122" stroke="#785F34" stroke-width="1.15"/>
+        <ellipse cx="189" cy="114" rx="3.3" ry="2.2" fill="#D5BC84" stroke="#3E3222" stroke-width="1.05"/>
+        <!-- 外纳收结 4（后跟收尾处外翻大草结） -->
+        <path d="M 215,103 L 224,101 M 216,105 L 226,106 M 215,107 L 223,111" stroke="#785F34" stroke-width="1.15"/>
+        <ellipse cx="215" cy="105" rx="3.4" ry="2.4" fill="#D5BC84" stroke="#3E3222" stroke-width="1.05"/>
+      </g>
+    </g>
+<g class="callout"><polyline points="114.0,198.0 138.0,180.0" fill="none" stroke="#3E3931" stroke-width="1.1"/><circle cx="114.0" cy="198.0" r="2.2" fill="#3E3931"/><g class="badge-pin"><circle cx="138.0" cy="180.0" r="9.0" fill="#3E3931" stroke="#FFFDF9" stroke-width="2.0"/><text x="138.0" y="183.6" text-anchor="middle" style="font-size:10.6px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">1</text></g></g>
+<g class="callout"><polyline points="189.0,222.0 214.0,196.0" fill="none" stroke="#2B4C65" stroke-width="1.1"/><circle cx="189.0" cy="222.0" r="2.2" fill="#2B4C65"/><g class="badge-pin"><circle cx="214.0" cy="196.0" r="9.0" fill="#2B4C65" stroke="#FFFDF9" stroke-width="2.0"/><text x="214.0" y="199.6" text-anchor="middle" style="font-size:10.6px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">2</text></g></g>
+<g class="callout"><polyline points="262.0,258.0 282.0,272.0" fill="none" stroke="#A62B21" stroke-width="1.1"/><circle cx="262.0" cy="258.0" r="2.2" fill="#A62B21"/><g class="badge-pin"><circle cx="282.0" cy="272.0" r="9.0" fill="#A62B21" stroke="#FFFDF9" stroke-width="2.0"/><text x="282.0" y="275.6" text-anchor="middle" style="font-size:10.6px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">3</text></g></g>
+<g class="callout"><polyline points="144.0,276.0 118.0,288.0" fill="none" stroke="#3E3931" stroke-width="1.1"/><circle cx="144.0" cy="276.0" r="2.2" fill="#3E3931"/><g class="badge-pin"><circle cx="118.0" cy="288.0" r="9.0" fill="#3E3931" stroke="#FFFDF9" stroke-width="2.0"/><text x="118.0" y="291.6" text-anchor="middle" style="font-size:10.6px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">4</text></g></g>
+</svg>

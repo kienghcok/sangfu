@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="996 630 124 126" width="124" height="126" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, SimSun, serif">
+  <defs>
+    <style>
+      text { font-family: "Noto Serif CJK SC", "Noto Serif SC", "Songti SC", "SimSun", serif; }
+      .title { font-size: 22px; font-weight: 700; fill: #24211D; letter-spacing: 1px; }
+      .subtitle { font-size: 12px; fill: #5C5549; }
+      .badge-text { font-size: 12px; font-weight: 700; fill: #FAF7F0; letter-spacing: 1px; }
+      .sec-title { font-size: 14.5px; font-weight: 700; fill: #24211D; }
+      .sec-sub { font-size: 11px; fill: #6B6356; }
+      .label-b { font-size: 11.5px; font-weight: 700; fill: #24211D; }
+      .label { font-size: 10.8px; fill: #3E3931; }
+      .label-sm { font-size: 9.8px; fill: #5C5549; }
+      .dim-r { font-size: 10.2px; font-weight: 700; fill: #A62B21; }
+      .dim-b { font-size: 10.2px; font-weight: 700; fill: #2B4C65; }
+      .dim-k { font-size: 10.2px; font-weight: 700; fill: #3E3931; }
+      .note-title { font-size: 11.5px; font-weight: 700; fill: #A62B21; }
+      .note-text { font-size: 10.6px; fill: #4A443A; }
+    </style>
+    <pattern id="rope-zoom" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#DECBA4"/>
+      <path d="M -3,9 L 9,-3 M 3,15 L 15,3" stroke="#8C7348" stroke-width="1.6"/>
+      <path d="M -1,11 L 11,-1 M 5,17 L 17,5" stroke="#EFE2C4" stroke-width="0.9"/>
+    </pattern>
+  </defs>
+  <rect x="996" y="630" width="124" height="126" fill="#FFFDF9"/>
+      <g transform="translate(1058.0,684.0)">
+
+      <path d="M -13.0,7.1 C -18.9,21.2 -24.8,35.4 -31.9,49.6 L -20.1,53.1 C -14.2,38.9 -8.3,24.8 -2.4,10.6 Z" fill="url(#rope-zoom)" stroke="#24211D" stroke-width="1.42" stroke-linejoin="round"/>
+      <path d="M 13.0,7.1 C 18.9,21.2 24.8,35.4 31.9,49.6 L 20.1,53.1 C 14.2,38.9 8.3,24.8 2.4,10.6 Z" fill="#E8D7B2" stroke="#24211D" stroke-width="1.42" stroke-linejoin="round"/>
+
+      <g stroke="#7A6238" stroke-width="1.06" stroke-linecap="round">
+        <path d="M -30.7,50.1 L -35.4,59.0 M -27.1,51.3 L -29.5,61.4 M -23.6,51.9 L -23.6,61.4 M -20.6,52.5 L -17.7,59.0"/>
+        <path d="M 30.7,50.1 L 35.4,59.0 M 27.1,51.3 L 29.5,61.4 M 23.6,51.9 L 23.6,61.4 M 20.6,52.5 L 17.7,59.0"/>
+      </g>
+
+      <path d="M -37.8,-42.5 C -30.7,-26.0 -22.4,-15.3 -11.8,-7.1 L -21.2,1.2 C -33.0,-9.4 -42.5,-22.4 -48.4,-38.9 Z" fill="url(#rope-zoom)" stroke="#24211D" stroke-width="1.42" stroke-linejoin="round"/>
+      <path d="M 37.8,-42.5 C 30.7,-26.0 22.4,-15.3 11.8,-7.1 L 21.2,1.2 C 33.0,-9.4 42.5,-22.4 48.4,-38.9 Z" fill="#E8D7B2" stroke="#24211D" stroke-width="1.42" stroke-linejoin="round"/>
+
+      <!-- 内层互穿底股（略深，示立体景深） -->
+      <path d="M -16.5,-10.6 C -4.7,-14.2 7.1,-14.2 17.7,-9.4 L 14.2,1.2 C 4.7,-2.4 -4.7,-2.4 -14.2,1.2 Z" fill="#C2AA7B" stroke="#24211D" stroke-width="1.42" stroke-linejoin="round"/>
+      <path d="M -16.5,10.6 C -4.7,14.2 7.1,14.2 17.7,9.4 L 14.2,-1.2 C 4.7,2.4 -4.7,2.4 -14.2,-1.2 Z" fill="#C2AA7B" stroke="#24211D" stroke-width="1.42" stroke-linejoin="round"/>
+
+      <!-- 左领环（饱满U形抱合，压过上股、包住下股） -->
+      <path d="M -2.4,-13.0 C -20.1,-15.3 -29.5,-7.1 -29.5,1.2 C -29.5,10.6 -18.9,16.5 -2.4,13.0 C -1.2,8.3 -1.2,4.7 -3.5,3.5 C -13.0,4.7 -16.5,2.4 -16.5,0.0 C -16.5,-2.4 -13.0,-4.7 -3.5,-3.5 C -1.2,-4.7 -1.2,-8.3 -2.4,-13.0 Z" fill="url(#rope-zoom)" stroke="#24211D" stroke-width="1.42" stroke-linejoin="round"/>
+      <!-- 左领立体折痕 -->
+      <path d="M -22.4,-5.9 C -24.8,-1.2 -24.8,4.7 -21.2,8.3" fill="none" stroke="#24211D" stroke-width="0.89" opacity="0.45" stroke-linecap="round"/>
+
+      <!-- 右领环（对称互锁抱合） -->
+      <path d="M 2.4,-13.0 C 20.1,-15.3 29.5,-7.1 29.5,1.2 C 29.5,10.6 18.9,16.5 2.4,13.0 C 1.2,8.3 1.2,4.7 3.5,3.5 C 13.0,4.7 16.5,2.4 16.5,0.0 C 16.5,-2.4 13.0,-4.7 3.5,-3.5 C 1.2,-4.7 1.2,-8.3 2.4,-13.0 Z" fill="#E8D7B2" stroke="#24211D" stroke-width="1.42" stroke-linejoin="round"/>
+      <!-- 右领立体折痕 -->
+      <path d="M 22.4,-5.9 C 24.8,-1.2 24.8,4.7 21.2,8.3" fill="none" stroke="#24211D" stroke-width="0.89" opacity="0.45" stroke-linecap="round"/>
+
+      <!-- 中心互扣咬合压段（明确左压右、右压左的真实方结交替拓扑） -->
+      <path d="M -7.1,-12.4 C 0.0,-13.2 7.1,-10.9 10.6,-4.1 L 2.4,-2.4 C 0.0,-5.0 -3.5,-5.3 -7.1,-4.2 Z" fill="url(#rope-zoom)" stroke="#24211D" stroke-width="1.42" stroke-linejoin="round"/>
+      <path d="M 7.1,12.4 C 0.0,13.2 -7.1,10.9 -10.6,4.1 L -2.4,2.4 C 0.0,5.0 3.5,5.3 7.1,4.2 Z" fill="#E8D7B2" stroke="#24211D" stroke-width="1.42" stroke-linejoin="round"/>
+    </g>
+<g class="badge-pin"><circle cx="1018.0" cy="646.0" r="9.0" fill="#2B4C65" stroke="#FFFDF9" stroke-width="2.0"/><text x="1018.0" y="649.6" text-anchor="middle" style="font-size:10.6px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">1</text></g>
+<g class="badge-pin"><circle cx="1022.0" cy="686.0" r="9.0" fill="#A62B21" stroke="#FFFDF9" stroke-width="2.0"/><text x="1022.0" y="689.6" text-anchor="middle" style="font-size:10.6px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">2</text></g>
+<g class="badge-pin"><circle cx="1058.0" cy="740.0" r="9.0" fill="#3E3931" stroke="#FFFDF9" stroke-width="2.0"/><text x="1058.0" y="743.6" text-anchor="middle" style="font-size:10.6px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">3</text></g>
+</svg>

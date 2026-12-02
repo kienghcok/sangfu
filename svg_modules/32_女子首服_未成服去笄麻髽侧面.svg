@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="486 174 246 258" width="246" height="258" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, SimSun, serif">
+  <defs>
+    <style>
+      text { font-family: "Noto Serif CJK SC", "Noto Serif SC", "Songti SC", "SimSun", serif; }
+      .title { font-size: 22px; font-weight: 700; fill: #24211D; letter-spacing: 1px; }
+      .subtitle { font-size: 12px; fill: #5C5549; }
+      .badge-text { font-size: 12px; font-weight: 700; fill: #FAF7F0; letter-spacing: 1px; }
+      .sec-title { font-size: 14.5px; font-weight: 700; fill: #24211D; }
+      .sec-sub { font-size: 11px; fill: #6B6356; }
+      .label-b { font-size: 11.5px; font-weight: 700; fill: #24211D; }
+      .label { font-size: 10.8px; fill: #3E3931; }
+      .label-sm { font-size: 9.8px; fill: #5C5549; }
+      .dim-r { font-size: 10.2px; font-weight: 700; fill: #A62B21; }
+      .dim-b { font-size: 10.2px; font-weight: 700; fill: #2B4C65; }
+      .dim-k { font-size: 10.2px; font-weight: 700; fill: #3E3931; }
+      .note-title { font-size: 11.5px; font-weight: 700; fill: #A62B21; }
+      .note-text { font-size: 10.6px; fill: #4A443A; }
+    </style>
+    <pattern id="hemp-strand" width="10" height="8" patternUnits="userSpaceOnUse">
+      <rect width="10" height="8" fill="#DFC99B"/>
+      <path d="M -2,7 L 7,-2 M 3,10 L 12,1" stroke="#9C8458" stroke-width="1.15"/>
+      <path d="M 0,4 L 10,4" stroke="#EFE1C2" stroke-width="0.65" stroke-dasharray="3,2"/>
+    </pattern>
+    <linearGradient id="hemp-fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ECE3CE" stop-opacity="1"/>
+      <stop offset="70%" stop-color="#ECE3CE" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FFFDF9" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="skin-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FAF6EE"/>
+      <stop offset="100%" stop-color="#EFE7D8"/>
+    </linearGradient>
+  </defs>
+  <rect x="486" y="174" width="246" height="258" fill="#FFFDF9"/>
+      <!-- 柔和渐隐侧面肩部与斩衰粗麻领口（底部无硬切黑线） -->
+    <path d="M 526,418 C 534,376 554,362 568,354 L 570,322 L 614,322 L 618,352 C 642,360 666,376 674,418 Z" fill="url(#hemp-fade)" stroke="none"/>
+    <path d="M 526,416 C 534,376 554,362 568,354 M 618,352 C 642,360 666,376 674,416" fill="none" stroke="#6B6356" stroke-width="1.1"/>
+    <path d="M 568,320 L 568,358 Q 592,370 618,354 L 616,318 Z" fill="url(#skin-grad)" stroke="#6B6356" stroke-width="1"/>
+    <path d="M 556,358 Q 592,376 628,356" fill="none" stroke="#8C7A5B" stroke-width="1.4"/>
+
+    <!-- 清秀柔和的女性侧面轮廓（头顶y=194, 下颌y=328，柔和鼻唇下巴曲线） -->
+    <path d="M 544,234 C 541,246 540,256 537,264 L 530,275 C 529,278 532,280 536,281 C 535,286 535,290 539,292 C 536,296 537,300 541,303 C 539,311 543,322 555,326 C 570,331 598,328 618,316 C 643,300 656,272 655,240 C 654,209 632,194 598,194 C 566,194 548,212 544,234 Z" fill="url(#skin-grad)" stroke="#5C5549" stroke-width="1.2"/>
+
+    <!-- 顺滑向后梳拢的秀发（无怪异锯齿鬓角） -->
+    <path d="M 544,230 C 550,204 570,194 600,194 C 634,194 657,213 658,246 C 658,278 643,304 622,318 C 617,302 613,286 609,268 C 606,256 598,250 591,252 C 584,254 580,260 574,256 C 568,252 565,240 554,234 Z" fill="#423D37" stroke="#24211D" stroke-width="1"/>
+    <!-- 自然贴合后脑中下部的露髻（y=252..282，圆润垂稳，非生硬凸角） -->
+    <path d="M 654,244 C 668,242 686,249 686,265 C 686,280 670,287 654,281 C 657,270 657,256 654,244 Z" fill="#322E29" stroke="#24211D" stroke-width="1.2"/>
+    <path d="M 657,255 Q 672,252 683,260 M 657,267 Q 672,265 683,272" fill="none" stroke="#6E675E" stroke-width="0.9"/>
+
+    <!-- 侧耳 (y=256..284 齐平) 与清秀眉眼 -->
+    <path d="M 594,256 C 587,257 586,280 595,284 C 602,286 604,273 601,260" fill="#F6F1E6" stroke="#6B6356" stroke-width="1"/>
+    <path d="M 542,258 Q 549,255 556,258 M 544,264 Q 549,266 554,264" fill="none" stroke="#6B6356" stroke-width="1"/>
+
+    <!-- 单束散麻连绵闭环路径（带真实麻纤维质感、清晰额前 X 压叠交麻、无断缝髻根平结！） -->
+    <!-- ① 去股（底层，自项后兜起绕耳后上方斜引至前额发际） -->
+    <path d="M 622,315 C 617,292 612,268 604,251 C 590,236 566,229 540,225" fill="none" stroke="#24211D" stroke-width="6.2" stroke-linecap="round"/>
+    <path d="M 622,315 C 617,292 612,268 604,251 C 590,236 566,229 540,225" fill="none" stroke="url(#hemp-strand)" stroke-width="3.8" stroke-linecap="round"/>
+    <path d="M 620,308 C 615,288 610,268 602,253 C 588,239 566,232 545,228" fill="none" stroke="#7A6238" stroke-width="0.7" opacity="0.75"/>
+
+    <!-- ② 额前真实 X 交麻（对侧来的麻束与本侧麻束在前额发际明显一压一叠交叉折返！） -->
+    <!-- 底层斜交叉短股（对侧来股斜向上压过发际） -->
+    <path d="M 538,232 L 552,220" stroke="#24211D" stroke-width="5.6" stroke-linecap="round"/>
+    <path d="M 538,232 L 552,220" stroke="#C2AA7B" stroke-width="3.2" stroke-linecap="round"/>
+    <!-- 回股（顶层，前额自下而上压过形成清晰 X 交叉，顺顶侧完整绕箍髻根至髻下！） -->
+    <path d="M 541,223 C 576,214 626,222 656,245 C 660,256 660,271 656,281" fill="none" stroke="#24211D" stroke-width="6.2" stroke-linecap="round"/>
+    <path d="M 541,223 C 576,214 626,222 656,245 C 660,256 660,271 656,281" fill="none" stroke="url(#hemp-strand)" stroke-width="3.8" stroke-linecap="round"/>
+    <!-- 前额 X 交麻顶层清晰压叠纹理 -->
+    <path d="M 543,224 C 575,217 624,224 653,245" fill="none" stroke="#F4E7CA" stroke-width="0.8" opacity="0.8"/>
+    <!-- 髻根双周麻圈束箍环（紧扣露髻根部） -->
+    <path d="M 653,243 C 659,254 659,270 654,281" fill="none" stroke="#24211D" stroke-width="6.4" stroke-linecap="round"/>
+    <path d="M 653,243 C 659,254 659,270 654,281" fill="none" stroke="#E3CE9E" stroke-width="3.8" stroke-linecap="round"/>
+    <path d="M 656,248 Q 658,255 656,262 M 656,266 Q 658,272 655,278" fill="none" stroke="#7A6238" stroke-width="0.85"/>
+
+    <!-- ③ 髻底垂散麻梢（带多缕麻纤维丝线与自然散须，自平结底口顺出！） -->
+    <path d="M 651,284 C 649,306 647,328 644,348 L 652,349 C 654,328 655,306 656,284 Z" fill="#DECBA4" stroke="#24211D" stroke-width="1.05"/>
+    <path d="M 658,284 C 660,306 663,328 666,349 L 674,348 C 671,328 667,306 664,284 Z" fill="#E8D6B0" stroke="#24211D" stroke-width="1.05"/>
+    <!-- 麻丝细纹与蓬松散梢 -->
+    <path d="M 652,290 L 647,354 M 654,290 L 650,356 M 661,290 L 668,356 M 663,290 L 672,354" stroke="#7A6238" stroke-width="0.85" stroke-linecap="round"/>
+    <path d="M 644,348 L 640,358 M 648,349 L 647,360 M 652,349 L 655,358 M 666,349 L 664,358 M 670,349 L 671,360 M 674,348 L 678,358" stroke="#7A6238" stroke-width="0.9" stroke-linecap="round"/>
+    <!-- 髻底紧凑立体平结（无缝连接麻圈与垂梢！） -->
+    <g transform="translate(657.0,282.0)">
+
+      <!-- 内层互穿底股（略深，示立体景深） -->
+      <path d="M -6.3,-4.0 C -1.8,-5.4 2.7,-5.4 6.8,-3.6 L 5.4,0.5 C 1.8,-0.9 -1.8,-0.9 -5.4,0.5 Z" fill="#BFA778" stroke="#24211D" stroke-width="0.85" stroke-linejoin="round"/>
+      <path d="M -6.3,4.0 C -1.8,5.4 2.7,5.4 6.8,3.6 L 5.4,-0.5 C 1.8,0.9 -1.8,0.9 -5.4,-0.5 Z" fill="#BFA778" stroke="#24211D" stroke-width="0.85" stroke-linejoin="round"/>
+
+      <!-- 左领环（饱满U形抱合，压过上股、包住下股） -->
+      <path d="M -0.9,-5.0 C -7.7,-5.9 -11.2,-2.7 -11.2,0.5 C -11.2,4.0 -7.2,6.3 -0.9,5.0 C -0.5,3.1 -0.5,1.8 -1.4,1.4 C -5.0,1.8 -6.3,0.9 -6.3,0.0 C -6.3,-0.9 -5.0,-1.8 -1.4,-1.4 C -0.5,-1.8 -0.5,-3.1 -0.9,-5.0 Z" fill="url(#hemp-strand)" stroke="#24211D" stroke-width="0.85" stroke-linejoin="round"/>
+      <!-- 左领立体折痕 -->
+      <path d="M -8.6,-2.2 C -9.5,-0.5 -9.5,1.8 -8.1,3.1" fill="none" stroke="#24211D" stroke-width="0.60" opacity="0.45" stroke-linecap="round"/>
+
+      <!-- 右领环（对称互锁抱合） -->
+      <path d="M 0.9,-5.0 C 7.7,-5.9 11.2,-2.7 11.2,0.5 C 11.2,4.0 7.2,6.3 0.9,5.0 C 0.5,3.1 0.5,1.8 1.4,1.4 C 5.0,1.8 6.3,0.9 6.3,0.0 C 6.3,-0.9 5.0,-1.8 1.4,-1.4 C 0.5,-1.8 0.5,-3.1 0.9,-5.0 Z" fill="#EFE1C2" stroke="#24211D" stroke-width="0.85" stroke-linejoin="round"/>
+      <!-- 右领立体折痕 -->
+      <path d="M 8.6,-2.2 C 9.5,-0.5 9.5,1.8 8.1,3.1" fill="none" stroke="#24211D" stroke-width="0.60" opacity="0.45" stroke-linecap="round"/>
+
+      <!-- 中心互扣咬合压段（明确左压右、右压左的真实方结交替拓扑） -->
+      <path d="M -2.7,-4.7 C 0.0,-5.0 2.7,-4.1 4.0,-1.6 L 0.9,-0.9 C 0.0,-1.9 -1.4,-2.0 -2.7,-1.6 Z" fill="url(#hemp-strand)" stroke="#24211D" stroke-width="0.85" stroke-linejoin="round"/>
+      <path d="M 2.7,4.7 C 0.0,5.0 -2.7,4.1 -4.0,1.6 L -0.9,0.9 C 0.0,1.9 1.4,2.0 2.7,1.6 Z" fill="#EFE1C2" stroke="#24211D" stroke-width="0.85" stroke-linejoin="round"/>
+    </g>
+<g class="callout"><polyline points="624.0,315.0 694.0,344.0" fill="none" stroke="#3E3931" stroke-width="1.1"/><circle cx="624.0" cy="315.0" r="2.2" fill="#3E3931"/><g class="badge-pin"><circle cx="694.0" cy="344.0" r="9.5" fill="#3E3931" stroke="#FFFDF9" stroke-width="2.0"/><text x="694.0" y="347.8" text-anchor="middle" style="font-size:11.2px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">1</text></g></g>
+<g class="callout"><polyline points="542.0,224.0 506.0,204.0" fill="none" stroke="#A62B21" stroke-width="1.1"/><circle cx="542.0" cy="224.0" r="2.2" fill="#A62B21"/><g class="badge-pin"><circle cx="506.0" cy="204.0" r="9.5" fill="#A62B21" stroke="#FFFDF9" stroke-width="2.0"/><text x="506.0" y="207.8" text-anchor="middle" style="font-size:11.2px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">2</text></g></g>
+<g class="callout"><polyline points="682.0,252.0 710.0,226.0" fill="none" stroke="#A62B21" stroke-width="1.1"/><circle cx="682.0" cy="252.0" r="2.2" fill="#A62B21"/><g class="badge-pin"><circle cx="710.0" cy="226.0" r="9.5" fill="#A62B21" stroke="#FFFDF9" stroke-width="2.0"/><text x="710.0" y="229.8" text-anchor="middle" style="font-size:11.2px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">3</text></g></g>
+<g class="callout"><polyline points="668.0,282.0 710.0,282.0" fill="none" stroke="#2B4C65" stroke-width="1.1"/><circle cx="668.0" cy="282.0" r="2.2" fill="#2B4C65"/><g class="badge-pin"><circle cx="710.0" cy="282.0" r="9.5" fill="#2B4C65" stroke="#FFFDF9" stroke-width="2.0"/><text x="710.0" y="285.8" text-anchor="middle" style="font-size:11.2px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">4</text></g></g>
+</svg>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="852 812 280 134" width="280" height="134" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, SimSun, serif">
+  <defs>
+    <style>
+      text { font-family: "Noto Serif CJK SC", "Noto Serif SC", "Songti SC", "SimSun", serif; }
+      .title { font-size: 22px; font-weight: 700; fill: #24211D; letter-spacing: 1px; }
+      .subtitle { font-size: 12px; fill: #5C5549; }
+      .badge-text { font-size: 12px; font-weight: 700; fill: #FAF7F0; letter-spacing: 1px; }
+      .sec-title { font-size: 14.5px; font-weight: 700; fill: #24211D; }
+      .sec-sub { font-size: 11px; fill: #6B6356; }
+      .label-b { font-size: 11.5px; font-weight: 700; fill: #24211D; }
+      .label { font-size: 10.8px; fill: #3E3931; }
+      .label-sm { font-size: 9.8px; fill: #5C5549; }
+      .dim-r { font-size: 10.2px; font-weight: 700; fill: #A62B21; }
+      .dim-b { font-size: 10.2px; font-weight: 700; fill: #2B4C65; }
+      .dim-k { font-size: 10.2px; font-weight: 700; fill: #3E3931; }
+      .note-title { font-size: 11.5px; font-weight: 700; fill: #A62B21; }
+      .note-text { font-size: 10.6px; fill: #4A443A; }
+    </style>
+  </defs>
+  <rect x="852" y="812" width="280" height="134" fill="#FFFDF9"/>
+      
+    <path d="M 862,914 Q 992,890 1122,914 L 1122,936 L 862,936 Z" fill="#EFE7D8" stroke="#8C8375" stroke-width="1" stroke-dasharray="3,2"/>
+    
+    <!-- 内侧麻梢贴头 -->
+    <rect x="966" y="868" width="152" height="16" rx="4" fill="#E8DEC8" stroke="#24211D" stroke-width="1.2"/>
+    <!-- 外侧牡麻根压外 -->
+    <rect x="866" y="848" width="150" height="16" rx="4" fill="#D5C6A5" stroke="#24211D" stroke-width="1.2"/>
+    <rect x="984" y="844" width="5" height="44" rx="2" fill="#FAF7F0" stroke="#2B4C65" stroke-width="1.1"/>
+    <rect x="990" y="844" width="5" height="44" rx="2" fill="#FAF7F0" stroke="#2B4C65" stroke-width="1.1"/>
+    <rect x="996" y="844" width="5" height="44" rx="2" fill="#FAF7F0" stroke="#2B4C65" stroke-width="1.1"/>
+    
+<g class="badge-pin"><circle cx="992.0" cy="922.0" r="9.5" fill="#3E3931" stroke="#FFFDF9" stroke-width="2.0"/><text x="992.0" y="925.8" text-anchor="middle" style="font-size:11.2px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">1</text></g>
+<g class="badge-pin"><circle cx="912.0" cy="856.0" r="9.5" fill="#2B4C65" stroke="#FFFDF9" stroke-width="2.0"/><text x="912.0" y="859.8" text-anchor="middle" style="font-size:11.2px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">2</text></g>
+<g class="badge-pin"><circle cx="1078.0" cy="876.0" r="9.5" fill="#3E3931" stroke="#FFFDF9" stroke-width="2.0"/><text x="1078.0" y="879.8" text-anchor="middle" style="font-size:11.2px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">3</text></g>
+<g class="badge-pin"><circle cx="992.0" cy="828.0" r="9.0" fill="#2B4C65" stroke="#FFFDF9" stroke-width="2.0"/><text x="992.0" y="831.6" text-anchor="middle" style="font-size:10.6px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">4</text></g>
+</svg>

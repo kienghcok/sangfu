@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="488 634 686 250" width="686" height="250" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, SimSun, serif">
+  <defs>
+    <style>
+      text { font-family: "Noto Serif CJK SC", "Noto Serif SC", "Songti SC", "SimSun", serif; }
+      .title { font-size: 22px; font-weight: 700; fill: #24211D; letter-spacing: 1px; }
+      .subtitle { font-size: 12.5px; fill: #5C5549; }
+      .badge-text { font-size: 12px; font-weight: 700; fill: #FAF7F0; letter-spacing: 1px; }
+      .sec-title { font-size: 15px; font-weight: 700; fill: #24211D; }
+      .sec-sub { font-size: 11.5px; fill: #6B6356; }
+      .label-b { font-size: 12px; font-weight: 700; fill: #24211D; }
+      .label { font-size: 11px; fill: #3E3931; }
+      .label-sm { font-size: 10px; fill: #5C5549; }
+      .dim-r { font-size: 10.5px; font-weight: 700; fill: #A62B21; }
+      .dim-b { font-size: 10.5px; font-weight: 700; fill: #2B4C65; }
+      .dim-k { font-size: 10.5px; font-weight: 700; fill: #3E3931; }
+      .note-title { font-size: 12px; font-weight: 700; fill: #A62B21; }
+      .note-text { font-size: 11px; fill: #4A443A; }
+    </style>
+    <pattern id="hemp-base" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#F2EBDC"/>
+      <path d="M 0 4 L 8 4 M 4 0 L 4 8" stroke="#E0D5BE" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="hemp-shadow" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#E8DEC8"/>
+      <path d="M 0 4 L 8 4 M 4 0 L 4 8" stroke="#D4C7AC" stroke-width="0.7"/>
+      <path d="M 0 8 L 8 0" stroke="#D9CEB6" stroke-width="0.5"/>
+    </pattern>
+    <marker id="arr-r-e" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 7.5 4 L 0 6.5 Z" fill="#A62B21"/>
+    </marker>
+    <marker id="arr-r-s" viewBox="0 0 8 8" refX="1" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 8 1.5 L 0.5 4 L 8 6.5 Z" fill="#A62B21"/>
+    </marker>
+    <marker id="arr-b-e" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 7.5 4 L 0 6.5 Z" fill="#2B4C65"/>
+    </marker>
+    <marker id="arr-b-s" viewBox="0 0 8 8" refX="1" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 8 1.5 L 0.5 4 L 8 6.5 Z" fill="#2B4C65"/>
+    </marker>
+  </defs>
+  <rect x="488" y="634" width="686" height="250" fill="#FFFDF9"/>
+      <line x1="477" y1="682" x2="1127" y2="682" stroke="#2B4C65" stroke-width="1.3"/>
+    <line x1="802" y1="664" x2="802" y2="884.0" stroke="#2B4C65" stroke-width="1" stroke-dasharray="5,3,1.5,3"/>
+    <rect x="730" y="682" width="72" height="72.0" fill="url(#hemp-base)" stroke="#24211D" stroke-width="1.2"/>
+    <rect x="802" y="682" width="72" height="72.0" fill="url(#hemp-base)" stroke="#24211D" stroke-width="1.2"/>
+    <line x1="802" y1="682" x2="802" y2="754.0" stroke="#A62B21" stroke-width="2" stroke-dasharray="3.5,2"/>
+    <line x1="730" y1="754.0" x2="874" y2="754.0" stroke="#A62B21" stroke-width="1.8" stroke-dasharray="3.5,2"/>
+    <polygon points="730,682 730,754.0 686.8,754.0 614.8,862.0 571.6,862.0 571.6,682" fill="url(#hemp-base)" stroke="#24211D" stroke-width="1.2"/>
+    <line x1="650.8" y1="682" x2="650.8" y2="808.0" stroke="#2B4C65" stroke-width="1.2" stroke-dasharray="4,2.5"/>
+    <polyline points="730,754.0 686.8,754.0 614.8,862.0 571.6,862.0" fill="none" stroke="#A62B21" stroke-width="1.8" stroke-dasharray="3.5,2"/>
+    <polygon points="874,682 874,754.0 917.2,754.0 989.2,862.0 1032.4,862.0 1032.4,682" fill="url(#hemp-base)" stroke="#24211D" stroke-width="1.2"/>
+    <line x1="953.2" y1="682" x2="953.2" y2="808.0" stroke="#2B4C65" stroke-width="1.2" stroke-dasharray="4,2.5"/>
+    <polyline points="874,754.0 917.2,754.0 989.2,862.0 1032.4,862.0" fill="none" stroke="#A62B21" stroke-width="1.8" stroke-dasharray="3.5,2"/>
+    <rect x="505.6" y="682" width="66" height="72.0" fill="url(#hemp-shadow)" stroke="#24211D" stroke-width="1.2"/>
+    <rect x="1032.4" y="682" width="66" height="72.0" fill="url(#hemp-shadow)" stroke="#24211D" stroke-width="1.2"/>
+    <line x1="505.6" y1="754.0" x2="571.6" y2="754.0" stroke="#A62B21" stroke-width="1.8" stroke-dasharray="3.5,2"/>
+    <line x1="1032.4" y1="754.0" x2="1098.4" y2="754.0" stroke="#A62B21" stroke-width="1.8" stroke-dasharray="3.5,2"/>
+    <path d="M 666.0,666 C 656.0,656 644.0,656 636.0,666" fill="none" stroke="#2B4C65" stroke-width="1.1" marker-end="url(#arr-b-e)"/>
+    <path d="M 938.0,666 C 948.0,656 960.0,656 968.0,666" fill="none" stroke="#2B4C65" stroke-width="1.1" marker-end="url(#arr-b-e)"/>
+    <line x1="1110.4" y1="682" x2="1110.4" y2="754.0" stroke="#2B4C65" stroke-width="0.9" marker-start="url(#arr-b-s)" marker-end="url(#arr-b-e)"/>
+    <line x1="1046.4" y1="862.0" x2="1110.4" y2="862.0" stroke="#A62B21" stroke-width="0.7" stroke-dasharray="2,2"/>
+    <line x1="1110.4" y1="756.0" x2="1110.4" y2="862.0" stroke="#A62B21" stroke-width="0.9" marker-start="url(#arr-r-s)" marker-end="url(#arr-r-e)"/>
+<text x="1118.0" y="723.0" text-anchor="start" style="font-size:13.5px;font-weight:700;fill:#2B4C65;paint-order:stroke;stroke:#FFFDF9;stroke-width:3.2px;stroke-linejoin:round;">1尺</text>
+<text x="1118.0" y="816.0" text-anchor="start" style="font-size:13.5px;font-weight:700;fill:#A62B21;paint-order:stroke;stroke:#FFFDF9;stroke-width:3.2px;stroke-linejoin:round;">2尺5寸</text>
+<g class="badge-pin"><circle cx="766.0" cy="718.0" r="12.0" fill="#2B4C65" stroke="#FFFDF9" stroke-width="2.0"/><text x="766.0" y="722.8" text-anchor="middle" style="font-size:14.2px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">1</text></g>
+<g class="badge-pin"><circle cx="692.0" cy="718.0" r="12.0" fill="#A62B21" stroke="#FFFDF9" stroke-width="2.0"/><text x="692.0" y="722.8" text-anchor="middle" style="font-size:14.2px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">2</text></g>
+<g class="badge-pin"><circle cx="610.0" cy="764.0" r="12.0" fill="#A62B21" stroke="#FFFDF9" stroke-width="2.0"/><text x="610.0" y="768.8" text-anchor="middle" style="font-size:14.2px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">3</text></g>
+<g class="badge-pin"><circle cx="539.0" cy="718.0" r="12.0" fill="#3E3931" stroke="#FFFDF9" stroke-width="2.0"/><text x="539.0" y="722.8" text-anchor="middle" style="font-size:14.2px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">4</text></g>
+<g class="badge-pin"><circle cx="651.0" cy="650.0" r="11.0" fill="#2B4C65" stroke="#FFFDF9" stroke-width="2.0"/><text x="651.0" y="654.4" text-anchor="middle" style="font-size:13.0px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">5</text></g>
+<g class="badge-pin"><circle cx="802.0" cy="780.0" r="11.0" fill="#A62B21" stroke="#FFFDF9" stroke-width="2.0"/><text x="802.0" y="784.4" text-anchor="middle" style="font-size:13.0px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">6</text></g>
+</svg>

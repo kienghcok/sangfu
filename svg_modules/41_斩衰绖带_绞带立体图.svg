@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="872 162 246 156" width="246" height="156" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, SimSun, serif">
+  <defs>
+    <style>
+      text { font-family: "Noto Serif CJK SC", "Noto Serif SC", "Songti SC", "SimSun", serif; }
+      .title { font-size: 22px; font-weight: 700; fill: #24211D; letter-spacing: 1px; }
+      .subtitle { font-size: 12px; fill: #5C5549; }
+      .badge-text { font-size: 12px; font-weight: 700; fill: #FAF7F0; letter-spacing: 1px; }
+      .sec-title { font-size: 14.5px; font-weight: 700; fill: #24211D; }
+      .sec-sub { font-size: 11px; fill: #6B6356; }
+      .label-b { font-size: 11.5px; font-weight: 700; fill: #24211D; }
+      .label { font-size: 10.8px; fill: #3E3931; }
+      .label-sm { font-size: 9.8px; fill: #5C5549; }
+      .dim-r { font-size: 10.2px; font-weight: 700; fill: #A62B21; }
+      .dim-b { font-size: 10.2px; font-weight: 700; fill: #2B4C65; }
+      .dim-k { font-size: 10.2px; font-weight: 700; fill: #3E3931; }
+      .note-title { font-size: 11.5px; font-weight: 700; fill: #A62B21; }
+      .note-text { font-size: 10.6px; fill: #4A443A; }
+    </style>
+    <pattern id="jiaodai-braid" width="9" height="9" patternUnits="userSpaceOnUse">
+      <rect width="9" height="9" fill="#C9AF7C"/>
+      <path d="M -2,7 L 7,-2 M 2,11 L 11,2" stroke="#6B532D" stroke-width="1.4"/>
+      <path d="M 0,9 L 9,0" stroke="#EFE1C2" stroke-width="0.95"/>
+    </pattern>
+    <linearGradient id="band-shade-v" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF9EB" stop-opacity="0.32"/>
+      <stop offset="45%" stop-color="#D5BE90" stop-opacity="0.0"/>
+      <stop offset="100%" stop-color="#3E2F18" stop-opacity="0.34"/>
+    </linearGradient>
+  </defs>
+  <rect x="872" y="162" width="246" height="156" fill="#FFFDF9"/>
+      <g id="jiaodai-ring-3d">
+      <!-- 后半环（暗面立体带） -->
+      <path d="M 888,214 C 892,190 932,179 987,179 C 1042,179 1082,190 1086,214 L 1079,221 C 1072,202 1036,192 987,192 C 938,192 902,202 895,221 Z" fill="url(#jiaodai-braid)" stroke="#24211D" stroke-width="1.2"/>
+      <path d="M 888,214 C 892,190 932,179 987,179 C 1042,179 1082,190 1086,214 L 1079,221 C 1072,202 1036,192 987,192 C 938,192 902,202 895,221 Z" fill="#4A381D" fill-opacity="0.22" stroke="none"/>
+
+      <!-- 前半环左侧段（连至彄子环颈） -->
+      <path d="M 888,214 C 893,228 914,237 944,240 L 942,250 C 908,246 886,235 884,222 C 884,218 886,216 888,214 Z" fill="url(#jiaodai-braid)" stroke="#24211D" stroke-width="1.25"/>
+      <!-- 彄子环颈捆扎三道 -->
+      <rect x="938" y="237" width="8" height="15" rx="2" fill="#DECBA4" stroke="#24211D" stroke-width="1.05"/>
+      <line x1="941" y1="238" x2="941" y2="251" stroke="#6E5830" stroke-width="0.8"/>
+      <line x1="944" y1="238" x2="944" y2="251" stroke="#6E5830" stroke-width="0.8"/>
+
+      <!-- 彄子立体中空套环（上下弧围出清晰穿孔！） -->
+      <path d="M 946,238 C 964,234 978,238 978,246 C 978,254 964,257 946,252 L 947,247 C 960,250 970,248 970,246 C 970,243 960,241 947,243 Z" fill="url(#jiaodai-braid)" stroke="#24211D" stroke-width="1.2"/>
+
+      <!-- 前半环右侧段（绕腰回到彄子环右侧，穿过彄子孔洞） -->
+      <path d="M 1086,214 C 1088,220 1088,226 1084,231 C 1072,243 1036,251 976,251 L 976,241 C 1030,241 1066,234 1078,222 C 1081,219 1084,216 1086,214 Z" fill="url(#jiaodai-braid)" stroke="#24211D" stroke-width="1.25"/>
+
+      <!-- 穿出彄子后自然反折垂下之紧实绳尾（带立体渐变与短须） -->
+      <path d="M 964,245 C 970,239 981,240 987,249 C 993,260 996,276 997,298 L 986,299 C 985,279 982,265 977,256 C 974,251 968,250 963,251 Z" fill="url(#jiaodai-braid)" stroke="#24211D" stroke-width="1.25" stroke-linejoin="round"/>
+      <path d="M 964,245 C 970,239 981,240 987,249 C 993,260 996,276 997,298 L 986,299 C 985,279 982,265 977,256 C 974,251 968,250 963,251 Z" fill="url(#band-shade-v)" stroke="none"/>
+      <!-- 绳尾短齐麻须（紧实不散） -->
+      <path d="M 987,299 L 986,306 M 990,299 L 990,308 M 993,299 L 994,307 M 996,298 L 998,305" stroke="#6E5830" stroke-width="0.95" stroke-linecap="round"/>
+    </g>
+<g class="callout"><polyline points="960.0,236.0 918.0,180.0" fill="none" stroke="#A62B21" stroke-width="1.1"/><circle cx="960.0" cy="236.0" r="2.2" fill="#A62B21"/><g class="badge-pin"><circle cx="918.0" cy="180.0" r="9.5" fill="#A62B21" stroke="#FFFDF9" stroke-width="2.0"/><text x="918.0" y="183.8" text-anchor="middle" style="font-size:11.2px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">1</text></g></g>
+<g class="callout"><polyline points="1064.0,198.0 1098.0,178.0" fill="none" stroke="#2B4C65" stroke-width="1.1"/><circle cx="1064.0" cy="198.0" r="2.2" fill="#2B4C65"/><g class="badge-pin"><circle cx="1098.0" cy="178.0" r="9.5" fill="#2B4C65" stroke="#FFFDF9" stroke-width="2.0"/><text x="1098.0" y="181.8" text-anchor="middle" style="font-size:11.2px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">2</text></g></g>
+<g class="callout"><polyline points="996.0,274.0 1054.0,274.0" fill="none" stroke="#2B4C65" stroke-width="1.1"/><circle cx="996.0" cy="274.0" r="2.2" fill="#2B4C65"/><g class="badge-pin"><circle cx="1054.0" cy="274.0" r="9.5" fill="#2B4C65" stroke="#FFFDF9" stroke-width="2.0"/><text x="1054.0" y="277.8" text-anchor="middle" style="font-size:11.2px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">3</text></g></g>
+</svg>

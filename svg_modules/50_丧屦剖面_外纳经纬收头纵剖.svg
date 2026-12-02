@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="138 316 128 58" width="128" height="58" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, SimSun, serif">
+  <defs>
+    <style>
+      text { font-family: "Noto Serif CJK SC", "Noto Serif SC", "Songti SC", "SimSun", serif; }
+      .title { font-size: 22px; font-weight: 700; fill: #24211D; letter-spacing: 1px; }
+      .subtitle { font-size: 12px; fill: #5C5549; }
+      .badge-text { font-size: 12px; font-weight: 700; fill: #FAF7F0; letter-spacing: 1px; }
+      .sec-title { font-size: 15px; font-weight: 700; fill: #24211D; }
+      .sec-sub { font-size: 11.5px; fill: #6B6356; }
+      .label-b { font-size: 12px; font-weight: 700; fill: #24211D; }
+      .label { font-size: 11px; fill: #3E3931; }
+      .label-sm { font-size: 10px; fill: #5C5549; }
+      .dim-r { font-size: 10.5px; font-weight: 700; fill: #A62B21; }
+      .dim-b { font-size: 10.5px; font-weight: 700; fill: #2B4C65; }
+      .dim-k { font-size: 10.5px; font-weight: 700; fill: #3E3931; }
+      .note-title { font-size: 12px; font-weight: 700; fill: #A62B21; }
+      .note-text { font-size: 11px; fill: #4A443A; }
+    </style>
+    <pattern id="sole-braid" width="8" height="6" patternUnits="userSpaceOnUse">
+      <rect width="8" height="6" fill="#C9AF7A"/>
+      <path d="M -1,6 L 4,0 M 3,6 L 8,0" stroke="#785F34" stroke-width="1.05"/>
+    </pattern>
+  </defs>
+  <rect x="138" y="316" width="128" height="58" fill="#FFFDF9"/>
+      <!-- 厚草底 -->
+    <rect x="148" y="356" width="76" height="9" rx="2" fill="url(#sole-braid)" stroke="#24211D" stroke-width="1.1"/>
+    <!-- 连续竖向经绳自草底编缝弯起，S形上下穿锁三层横纬草辫，再向外穿出打结 -->
+    <path d="M 186,356 L 186,329 C 186,323 196,323 196,329 C 196,335 186,335 186,340 C 186,345 196,345 196,350 C 196,353 199,353 222,353" fill="none" stroke="#24211D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 186,356 L 186,329 C 186,323 196,323 196,329 C 196,335 186,335 186,340 C 186,345 196,345 196,350 C 196,353 199,353 222,353" fill="none" stroke="#DECBA4" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- 三层横纬草辫（被经绳牢牢咬合穿锁！） -->
+    <ellipse cx="191" cy="348" rx="4.2" ry="2.8" fill="#E3CE9E" stroke="#24211D" stroke-width="1"/>
+    <ellipse cx="191" cy="339" rx="4.2" ry="2.8" fill="#E3CE9E" stroke="#24211D" stroke-width="1"/>
+    <ellipse cx="191" cy="330" rx="4.2" ry="2.8" fill="#D9C18D" stroke="#24211D" stroke-width="1"/>
+    <!-- 经绳正面压段（形成真正交织！） -->
+    <path d="M 195,351 L 187,344 M 187,336 L 195,329" stroke="#24211D" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M 195,351 L 187,344 M 187,336 L 195,329" stroke="#E8D6B0" stroke-width="1.2" stroke-linecap="round"/>
+    <!-- 外侧穿出打结露须（同色粗草结＋红引注） -->
+    <circle cx="222" cy="352" r="3.4" fill="#D5BC84" stroke="#24211D" stroke-width="1.1"/>
+    <path d="M 225,350 L 238,346 M 225,352 L 240,352 M 225,354 L 237,358" stroke="#785F34" stroke-width="1.2"/>
+    
+    
+    
+<g class="badge-pin"><circle cx="166.0" cy="336.0" r="8.0" fill="#3E3931" stroke="#FFFDF9" stroke-width="2.0"/><text x="166.0" y="339.2" text-anchor="middle" style="font-size:9.4px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">1</text></g>
+<g class="badge-pin"><circle cx="212.0" cy="332.0" r="8.0" fill="#2B4C65" stroke="#FFFDF9" stroke-width="2.0"/><text x="212.0" y="335.2" text-anchor="middle" style="font-size:9.4px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">2</text></g>
+<g class="badge-pin"><circle cx="248.0" cy="352.0" r="8.0" fill="#A62B21" stroke="#FFFDF9" stroke-width="2.0"/><text x="248.0" y="355.2" text-anchor="middle" style="font-size:9.4px;font-weight:700;fill:#FFFDF9;font-family:sans-serif;">3</text></g>
+</svg>
